@@ -2186,7 +2186,8 @@
   },
   "navn": "Tiramigloop",
   "notater": "",
-  "porsjoner": 1
+  "porsjoner": 1,
+  "favoritt": true
  },
  "udon-kjottdeig": {
   "ingredienser": [
