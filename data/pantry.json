@@ -1,26 +1,4 @@
 {
- "custom": [
-  {
-   "navn": "Jalapeño",
-   "sek": "Frukt & grønt"
-  },
-  {
-   "navn": "Biff",
-   "sek": "Kjøtt & fisk"
-  },
-  {
-   "navn": "Cola Zero",
-   "sek": "Annet"
-  },
-  {
-   "navn": "Udon",
-   "sek": "Annet"
-  },
-  {
-   "navn": "Sesamdressing",
-   "sek": "Sauser & krydder"
-  }
- ],
  "have": [
   "agurk",
   "akasiehonning",
@@ -60,6 +38,7 @@
   "pak choi",
   "pesto",
   "riseddik",
+  "rosenkål",
   "rundstykker",
   "rød chili",
   "salt",
@@ -79,5 +58,27 @@
   "vaniljesukker",
   "yoghurt",
   "yt protein sjokolade"
+ ],
+ "custom": [
+  {
+   "navn": "Jalapeño",
+   "sek": "Frukt & grønt"
+  },
+  {
+   "navn": "Biff",
+   "sek": "Kjøtt & fisk"
+  },
+  {
+   "navn": "Cola Zero",
+   "sek": "Annet"
+  },
+  {
+   "navn": "Udon",
+   "sek": "Annet"
+  },
+  {
+   "navn": "Sesamdressing",
+   "sek": "Sauser & krydder"
+  }
  ]
 }
