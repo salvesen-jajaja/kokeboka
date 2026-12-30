@@ -50,6 +50,7 @@ header.top{background:var(--paper);border-bottom:1px solid var(--line);padding-t
 .brand .count{font-size:.82rem;color:var(--muted)}
 .help{width:100%;display:flex;align-items:center;justify-content:center;gap:10px;border:0;border-radius:var(--r);padding:16px;background:var(--red);color:var(--red-ink);font-weight:600;font-size:1.08rem;cursor:pointer;box-shadow:0 6px 18px rgba(140,20,30,.25)}
 .help svg{width:24px;height:24px;flex:none}
+.help.alt{background:var(--paper);color:var(--red);border:1.5px solid var(--red);box-shadow:none;margin-top:8px;padding:13px}
 .tabs{display:flex;gap:4px;margin-top:14px}
 .tab{flex:1;background:none;border:0;border-bottom:3px solid transparent;padding:10px 6px 9px;cursor:pointer;font-weight:500;color:var(--muted);font-size:.95rem}
 .tab[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--red)}
@@ -201,6 +202,12 @@ textarea.input{min-height:90px;resize:vertical}
 .resgrp>h4{font-family:var(--f-head);font-size:1.5rem;margin:0 0 8px}
 .stick{position:sticky;bottom:0;background:linear-gradient(transparent,var(--bg) 30%);padding:18px 0 4px;margin-top:4px}
 
+/* hva kan jeg lage */
+.ideaimgs{display:grid;grid-template-columns:1fr 1fr;gap:8px}.ideaimgs div{position:relative}.ideaimgs img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;display:block}.ideaimgs .iconbtn{position:absolute;top:6px;right:6px}
+.ideapick{display:grid;gap:8px}.ideapick label{display:block;text-align:center;position:relative}.ideapick input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}.ideapick label:focus-within{outline:2px solid var(--brass);outline-offset:2px}
+.ideaerr{margin:0;padding:12px 14px;border-radius:12px;background:var(--warn-bg);color:var(--warn);overflow-wrap:anywhere}
+.ideadet summary{cursor:pointer;font-weight:600;padding:10px 0;min-height:44px}
+
 /* shopping / pantry */
 .shop-sec h3,.pan-sec h3{margin:20px 0 6px;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--red);font-weight:600;display:flex;gap:10px;align-items:center}
 .shop-sec h3::after,.pan-sec h3::after{content:"";flex:1;height:1px;background:var(--line)}
@@ -226,6 +233,7 @@ textarea.input{min-height:90px;resize:vertical}
   <div class="wrap">
     <div class="brand"><h1>Kokeboka</h1><span class="count" id="count">Laster …</span><button class="sync" id="sync" type="button" aria-label="Synkronisering og innstillinger"><i></i><span>Synk</span></button></div>
     <button class="help" id="help" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2.4l2.2 10.2h9.6L19.5 7H6.3"/><circle cx="9" cy="19" r="1.5"/><circle cx="16" cy="19" r="1.5"/></svg>Hjelp, jeg er på butikken!</button>
+    <button class="help alt" id="idea" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l1.6-2.5h6.8L17 8h3v11H4Z"/><circle cx="12" cy="13" r="3.4"/></svg>Hva kan jeg lage?</button>
     <div class="tabs" role="tablist">
       <button class="tab" role="tab" id="tab-lib" aria-selected="true">Oppskrifter</button>
       <button class="tab" role="tab" id="tab-pan" aria-selected="false">Hjemme</button>
@@ -350,7 +358,7 @@ function renderLib(){
 /* ---------- sheet ---------- */
 let serv=1,confirmDel=false,vSel=0,assets=null,downloads=null;
 function openSheet(h){$("#sheet").innerHTML=h;$("#scrim").hidden=false;document.body.style.overflow="hidden";$("#sheet").scrollTop=0}
-function closeSheet(){ed=null;$("#scrim").hidden=true;$("#sheet").innerHTML="";$("#sheet").dataset.mode="";$("#sheet").dataset.id="";document.body.style.overflow=""}
+function closeSheet(){ed=null;ideaBack=false;$("#scrim").hidden=true;$("#sheet").innerHTML="";$("#sheet").dataset.mode="";$("#sheet").dataset.id="";document.body.style.overflow=""}
 const cartOnSVG=`<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 3h2.2l2 9.2h8.6L17 6H5.2Z" fill="currentColor" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M8.4 8.6l1.6 1.6 3-3" fill="none" stroke="var(--paper)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="7.6" cy="16" r="1.4" fill="currentColor"/><circle cx="13.6" cy="16" r="1.4" fill="currentColor"/></svg>`;
 const cartSVG=`<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 3h2.2l2 9.2h8.6L17 6H5.2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="7.6" cy="16" r="1.4" fill="currentColor"/><circle cx="13.6" cy="16" r="1.4" fill="currentColor"/></svg>`;
 function showRecipe(id){
@@ -789,7 +797,7 @@ $("#sheet").addEventListener("click",e=>{
   const vs=e.target.closest("[data-vsel]");if(vs){vSel=Number(vs.dataset.vsel);const y=sh.scrollTop;showRecipe(id);sh.scrollTop=y;return}
   const sv=e.target.closest("[data-serv]");if(sv){serv=Number(sv.dataset.serv);const y=sh.scrollTop;showRecipe(id);sh.scrollTop=y;return}
   const b=e.target.closest("[data-act]");if(!b)return;const a=b.dataset.act;
-  if(a==="close"){if(sh.dataset.mode==="recipe"&&sm.back){sm.back=false;sm.step=3;showStore()}else closeSheet()}
+  if(a==="close"){if(sh.dataset.mode==="recipe"&&ideaBack){ideaBack=false;showIdea()}else if(sh.dataset.mode==="recipe"&&sm.back){sm.back=false;sm.step=3;showStore()}else closeSheet()}
   else if(a==="edit")showForm(id);
   else if(a==="share")openShare(id);
   else if(a==="askdone"&&doneAsk){const extra=[];doneAsk.ask.forEach((i,ix)=>{const t=document.querySelector(`[data-ask="${ix}"]`);if(t?.getAttribute("aria-pressed")==="true")extra.push({key:i.key,navn:i.navn,sek:document.querySelector(`[data-asksek="${ix}"]`).value})});const f=doneAsk.finish;doneAsk=null;closeSheet();f(extra)}
@@ -806,6 +814,95 @@ $("#sheet").addEventListener("click",e=>{
   else if(a==="rmrow")b.closest("[data-row]").remove();
   else if(a==="shop-missing"){const r=S.recipes.find(x=>x.id===id);const v=vars(r)[vSel]||null;const l=missing(r,v).filter(i=>!olI(i));l.forEach(i=>addShop(target(i,v),v?r.navn+": "+v.navn:r.navn,i.eller?.length?null:i.sek));toast(`${l.length} ${l.length===1?"vare":"varer"} lagt i handlelisten`);const y=sh.scrollTop;showRecipe(id);sh.scrollTop=y}
   else if(a==="goshop"){closeSheet();setTab("shop");window.scrollTo(0,0)}
+});
+
+/* ---------- hva kan jeg lage? ---------- */
+/* Bilde -> avkryssing -> egne oppskrifter som passer + ferdig tekst til Claude-appen, som leser bildet og foreslår nye retter.
+   Bildene blir på telefonen til brukeren selv deler dem, og lagres aldri i repoet, som er offentlig. */
+const MATSEK=SECS.filter(s=>s!==HUS);
+let idea=null,ideaBack=false;
+const nyIdea=()=>{const cat=catalog(),sel=new Map();for(const k of S.have){const c=cat.get(k);sel.set(k,c?{navn:c.navn,sek:c.sek}:{navn:k[0].toUpperCase()+k.slice(1),sek:secOf(k)})}
+  return{t:Date.now(),step:1,bilder:[],hjemme:[...sel.keys()],sel,cat:suggestCat(),pors:1,tid:0,onske:"",lagre:false,err:""}};
+const ideaHas=i=>i.eller?.length?i.eller.some(n=>idea.sel.has(key(n))):key(i.navn)==="vann"||idea.sel.has(key(i.vare||i.navn));
+const ideaMiss=l=>l.filter(i=>!i.valgfri&&!ideaHas(i));
+const paintIdea=()=>{if(idea&&!$("#scrim").hidden&&$("#sheet").dataset.mode==="idea")showIdea()};
+function ideaPrompt(me){const n=[...me.sel.values()].map(x=>x.navn),b=me.bilder.length;
+  return `Hva kan jeg lage? Foreslå 3 ulike retter ut fra det jeg har. Svar på norsk bokmål.
+
+${b?`Bildet viser mat jeg har foran meg og helst vil bruke. Begynn med én linje om hva du ser, og si fra hvis noe er usikkert.\n`:""}Dette har jeg ${b?"også ":""}tilgjengelig: ${n.join(", ")||"ikke noe annet"}
+Måltid: ${me.cat||"hva som helst"}. Porsjoner: ${me.pors}.${me.tid?` Høyst ${me.tid} minutter.`:""}${me.onske.trim()?`\nØnske: ${me.onske.trim()}`:""}
+
+Slik skal forslagene være:
+- Rettene skal smake godt. Velg smaker som hører sammen, og tenk på syre, salt, fett, sødme og tekstur. Ikke bruk en ingrediens bare fordi den finnes, og ikke tving alt inn i én rett.
+- De skal være relativt velbalanserte: en god proteinkilde, grønnsaker eller frukt og passe mye fett og karbohydrat. Si fra hvis det jeg har ikke gir en balansert rett.
+- Minst ett forslag skal kunne lages uten å handle, hvis det er mulig. De andre kan mangle høyst to vanlige varer når det gjør retten tydelig bedre. Skriv hva som mangler.
+- For hver rett: navn, hvorfor den er god, tid, ingredienser med mengder, konkret fremgangsmåte med varme og tider, og anslått næringsinnhold per porsjon (kcal, protein, fett, karbohydrat, fiber).
+- Pass på trygg steking av kjøtt og kylling.
+- Si til slutt hvilken du ville laget.`}
+/* Nye varer legges i Hjemme bare når brukeren har bedt om det. */
+function ideaKeep(){const me=idea;if(!me.lagre)return;const cat=catalog();let n=0;for(const[k,x]of me.sel)if(!S.have.has(k)){S.have.add(k);n++;if(!cat.has(k))S.custom.push({navn:x.navn,sek:x.sek})}
+  me.lagre=false;if(n){queuePantry();render();toast(`${n} ${n===1?"vare":"varer"} lagt i Hjemme`)}}
+
+function showIdea(){
+  if(!idea)idea=nyIdea();const me=idea;
+  const T={1:["Hva har du?","Ta bilde av kjøleskapet, benken eller handleposen."],2:["Har du noe mer?","Krysset av = kan brukes. Fjern det du ikke har."],3:["Dette kan du lage","Oppskriftene dine, og nye ideer fra Claude."]}[me.step];
+  const h=`<div class="store-h"><div class="awning" aria-hidden="true"></div><h2>${T[0]}</h2><p style="margin:0;opacity:.9;font-size:.92rem">${T[1]}</p>
+    <div class="steps">${[1,2,3].map(i=>`<i class="${i<=me.step?"on":""}"></i>`).join("")}</div><button class="x" data-act="close" aria-label="Lukk">✕</button></div>`;
+  const err=me.err?`<p class="ideaerr" role="alert">${esc(me.err)}</p>`:"";
+  const tog=(k,x)=>`<button class="tog" data-idtog="${esc(k)}" data-navn="${esc(x.navn)}" data-sek="${esc(x.sek)}" aria-pressed="${me.sel.has(k)}">${esc(x.navn)}</button>`;
+  const grp=(t,l)=>l.length?`<div class="grp"><h4>${t}</h4><div class="togs">${l.map(([k,x])=>tog(k,x)).join("")}</div></div>`:"";
+  const chips=(f,l)=>`<div class="chips" style="margin-top:0">${l.map(([v,t])=>`<button class="chip" data-idset="${f}" data-v="${v}" aria-pressed="${String(me[f]??"")===String(v)}">${t}</button>`).join("")}</div>`;
+  let b="";
+  if(me.step===1)b=`${err}
+    ${me.bilder.length?`<div class="ideaimgs">${me.bilder.map((x,i)=>`<div><img src="${x.url}" alt="Bilde ${i+1}"><button class="iconbtn" data-idrm="${i}" aria-label="Fjern bilde ${i+1}">✕</button></div>`).join("")}</div>`:""}
+    ${me.bilder.length<4?`<div class="ideapick"><label class="btn${me.bilder.length?"":" primary"} big">Ta bilde<input type="file" accept="image/*" capture="environment" data-idfile></label><label class="btn big">Velg fra bilder<input type="file" accept="image/*" multiple data-idfile></label></div>`:""}
+    <p class="note">Bildet er til Claude, som leser det når du deler det i siste steg. Det lagres ikke i Kokeboka.</p>
+    <button class="btn ${me.bilder.length?"primary ":""}big" data-idact="videre">${me.bilder.length?"Videre →":"Fortsett uten bilde →"}</button>`;
+  else if(me.step===2){const cat=catalog(),sorter=l=>l.sort((a,b)=>a[1].navn.localeCompare(b[1].navn,"nb"));
+    const ekstra=[...me.sel].filter(([k])=>!me.hjemme.includes(k)&&!cat.has(k)),hj=me.hjemme.map(k=>[k,cat.get(k)||me.sel.get(k)||{navn:k,sek:secOf(k)}]);
+    const andre=[...cat].filter(([k,x])=>!me.hjemme.includes(k)&&x.sek!==HUS);
+    b=`${err}<div>${me.bilder.length?`<p class="note">Det som er på bildet, trenger du ikke krysse av for Claude. Gjør det likevel hvis du vil se hvilke av dine egne oppskrifter som passer.</p>`:""}${grp("Lagt til",ekstra)}
+      <form class="addrow" id="idea-add"><input class="input" id="idea-navn" placeholder="Legg til noe annet" autocomplete="off" aria-label="Legg til ingrediens"><button class="btn" type="submit">Legg til</button></form></div>
+      <details class="ideadet" open><summary>Fra Hjemme (${hj.length})</summary>${MATSEK.map(s=>grp(s,sorter(hj.filter(([,x])=>x.sek===s)))).join("")}</details>
+      <details class="ideadet"><summary>Andre varer fra oppskriftene (${andre.length})</summary>${MATSEK.map(s=>grp(s,sorter(andre.filter(([,x])=>x.sek===s)))).join("")}</details>
+      <div><p class="label">Måltid</p>${chips("cat",[...CATS.map(c=>[c,c]),["","Hva som helst"]])}</div>
+      <div><p class="label">Porsjoner</p>${chips("pors",[1,2,3,4,6].map(n=>[n,n]))}</div>
+      <div><p class="label">Tid</p>${chips("tid",[[0,"Samme for meg"],[15,"15 min"],[30,"30 min"],[60,"1 time"]])}</div>
+      <label class="field"><span>Noe du har lyst på, eller vil unngå?</span><input class="input" id="idea-onske" placeholder="F.eks. noe asiatisk, ikke for sterkt" value="${esc(me.onske)}"></label>
+      <label class="row" style="font-size:.95rem"><input type="checkbox" id="idea-lagre" ${me.lagre?"checked":""} style="width:22px;height:22px;flex:none;accent-color:var(--red)"> Lagre nye varer jeg har krysset av i Hjemme</label>
+      <div class="stick"><button class="btn primary big" data-idact="vis">Vis hva jeg kan lage →</button><button class="btn ghost" data-idact="tilbake" style="margin-top:6px">← Tilbake</button></div>`}
+  else{const egne=S.recipes.filter(r=>!incomplete(r)&&(!me.cat||cats(r).includes(me.cat))&&(!me.tid||!r.tid||r.tid<=me.tid)).map(r=>{const V=vars(r);const m=V.length?V.map((v,vi)=>({vi,m:ideaMiss(needed(r,v))})).sort((a,b)=>a.m.length-b.m.length)[0]:{vi:0,m:ideaMiss(needed(r,null))};return{r,...m}}).filter(x=>x.m.length<=2).sort((a,b)=>a.m.length-b.m.length).slice(0,5);
+    const mg=m=>m.length?`<div class="miss">Mangler: <b>${esc(m.map(i=>i.navn).join(", "))}</b></div>`:`<div class="tags"><span class="tag good">Ingenting å kjøpe</span></div>`;
+    const del=`<div class="resgrp"><h4>Nye ideer fra Claude</h4><div class="res"><p style="margin:0">Send listen${me.bilder.length?` og ${me.bilder.length===1?"bildet":"bildene"}`:""} til Claude-appen, så får du tre gjennomtenkte forslag.</p><div class="row" style="flex-wrap:wrap">${navigator.share?`<button class="btn primary" data-idact="del">Del med Claude</button>`:""}<button class="btn" data-idact="kopier">Kopier teksten</button><a class="btn ghost" href="https://claude.ai/new" target="_blank" rel="noopener" style="text-decoration:none;color:inherit">Åpne Claude</a></div>
+      <p class="note">${navigator.share?"Velg Claude i delingsmenyen. Teksten blir også kopiert, så du kan lime den inn hvis bare bildet kommer med.":`Lim teksten inn i Claude${me.bilder.length?" og legg ved bildet":""}.`}</p></div></div>`;
+    b=`${del}<div class="resgrp"><h4>Fra Kokeboka</h4>${egne.length?`<div style="display:grid;gap:10px">${egne.map(({r,vi,m})=>`<div class="res"><h3>${esc(r.navn)}${vars(r).length?`: ${esc(vars(r)[vi].navn)}`:""}</h3>${mg(m)}<div><button class="btn ghost" data-idvis="${esc(r.id)}" data-vi="${vi}">Se oppskrift</button></div></div>`).join("")}</div>`:`<p class="note">Ingen av oppskriftene dine passer med to eller færre varer i tillegg.</p>`}</div>
+      <div class="stick"><div class="row"><button class="btn" data-idact="videre">← Endre</button></div></div>`}
+  if(me.step>1||me.bilder.length)b+=`<button class="gadd" data-idact="nytt" style="justify-self:center">Begynn på nytt</button>`;
+  openSheet(h+`<div class="sh-body">${b}</div>`);$("#sheet").dataset.mode="idea";$("#sheet").dataset.id="";
+}
+$("#idea").onclick=()=>{if(!S.loaded){toast("Laster oppskriftene …");return}if(idea&&Date.now()-idea.t>7200000)idea=null;showIdea()};
+$("#sheet").addEventListener("change",async e=>{const t=e.target;if(!idea)return;
+  if(t.id==="idea-lagre"){idea.lagre=t.checked;return}
+  if(!("idfile" in t.dataset))return;const me=idea;me.err="";
+  for(const f of[...t.files].slice(0,4-me.bilder.length)){try{const blob=await shrink(f);me.bilder.push({blob,url:URL.createObjectURL(blob)})}catch{me.err="Kunne ikke åpne bildet. Prøv et annet."}}
+  if(me===idea)paintIdea()});
+$("#sheet").addEventListener("input",e=>{if(e.target.id==="idea-onske"&&idea)idea.onske=e.target.value});
+$("#sheet").addEventListener("submit",e=>{if(e.target.id!=="idea-add")return;e.preventDefault();const n=$("#idea-navn").value.trim();if(!n)return;
+  const c=catalog().get(key(n));idea.sel.set(key(n),{navn:c?.navn||n,sek:c?.sek||secOf(n)});const y=$("#sheet").scrollTop;showIdea();$("#sheet").scrollTop=y;$("#idea-navn").focus();toast((c?.navn||n)+" lagt til")});
+$("#sheet").addEventListener("click",async e=>{if($("#sheet").dataset.mode!=="idea"||!idea)return;const q=s=>e.target.closest(s),me=idea;let b;
+  if(b=q("[data-idtog]")){const k=b.dataset.idtog;me.sel.has(k)?me.sel.delete(k):me.sel.set(k,{navn:b.dataset.navn,sek:b.dataset.sek});b.setAttribute("aria-pressed",me.sel.has(k))}
+  else if(b=q("[data-idset]")){const f=b.dataset.idset;me[f]=f==="cat"?b.dataset.v:Number(b.dataset.v);b.parentElement.querySelectorAll("[data-idset]").forEach(x=>x.setAttribute("aria-pressed",x===b))}
+  else if(b=q("[data-idrm]")){const[x]=me.bilder.splice(Number(b.dataset.idrm),1);URL.revokeObjectURL(x.url);showIdea()}
+  else if(b=q("[data-idvis]")){const r=S.recipes.find(x=>x.id===b.dataset.idvis);if(!r)return;serv=r.porsjoner||1;vSel=Number(b.dataset.vi||0);ideaBack=true;showRecipe(r.id)}
+  else if(b=q("[data-idact]")){const a=b.dataset.idact;
+    if(a==="videre"){me.step=2;me.err="";showIdea()}
+    else if(a==="tilbake"){me.step=1;me.err="";showIdea()}
+    else if(a==="nytt"){me.bilder.forEach(x=>URL.revokeObjectURL(x.url));idea=null;showIdea()}
+    else if(a==="vis"){if(!me.sel.size&&!me.bilder.length){toast("Kryss av minst én ingrediens");return}ideaKeep();me.step=3;showIdea()}
+    else if(a==="del"){const files=me.bilder.map((x,i)=>new File([x.blob],`ingredienser-${i+1}.jpg`,{type:"image/jpeg"})),text=ideaPrompt(me);
+      navigator.clipboard?.writeText(text).catch(()=>{});
+      try{await navigator.share(files.length&&navigator.canShare?.({files,text})?{files,text}:{text})}catch(x){if(x.name!=="AbortError")toast("Kunne ikke dele. Kopier teksten i stedet.")}}
+    else if(a==="kopier"){try{await navigator.clipboard.writeText(ideaPrompt(me));toast("Kopiert. Lim inn i Claude.")}catch{toast("Kunne ikke kopiere")}}}
 });
 
 /* ---------- synk og innstillinger ---------- */
