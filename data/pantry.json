@@ -1,0 +1,83 @@
+{
+ "custom": [
+  {
+   "navn": "Jalapeño",
+   "sek": "Frukt & grønt"
+  },
+  {
+   "navn": "Biff",
+   "sek": "Kjøtt & fisk"
+  },
+  {
+   "navn": "Cola Zero",
+   "sek": "Annet"
+  },
+  {
+   "navn": "Udon",
+   "sek": "Annet"
+  },
+  {
+   "navn": "Sesamdressing",
+   "sek": "Sauser & krydder"
+  }
+ ],
+ "have": [
+  "agurk",
+  "akasiehonning",
+  "balsamico",
+  "balsamicoglaze",
+  "banan",
+  "biff",
+  "brød",
+  "chiafrø",
+  "chiliflak",
+  "cola zero",
+  "egg",
+  "espressopulver",
+  "gochujang",
+  "gresk yoghurt",
+  "gräddost",
+  "gulrot",
+  "havregryn",
+  "havremelk",
+  "hoisinsaus",
+  "honning",
+  "hvitløk",
+  "ingefær",
+  "jalapeño",
+  "kakaodrizzle",
+  "kakaopulver",
+  "ketchup",
+  "kiwi",
+  "kjøttdeig",
+  "kjøttdeig av storfe",
+  "kjøttdeig av storfe og svin",
+  "lime",
+  "majones",
+  "melk",
+  "mozzarella",
+  "olivenolje",
+  "pak choi",
+  "pesto",
+  "riseddik",
+  "rundstykker",
+  "rød chili",
+  "salt",
+  "sesamdressing",
+  "sesamfrø",
+  "sesamolje",
+  "sirup",
+  "soyasaus",
+  "spekeskinke",
+  "sriracha",
+  "sukker",
+  "søt chilisaus",
+  "tahini",
+  "tomat",
+  "udon",
+  "udonnudler",
+  "vaniljesukker",
+  "yoghurt",
+  "yt protein sjokolade"
+ ]
+}

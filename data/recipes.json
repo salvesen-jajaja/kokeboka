@@ -1,0 +1,2818 @@
+{
+ "brodmat": {
+  "ingredienser": [
+   {
+    "eller": [
+     "Brødskiver",
+     "Rundstykker",
+     "Grove knekkebrød"
+    ],
+    "enhet": "",
+    "gruppe": "Brød",
+    "mengde": null,
+    "navn": "Brødskiver, rundstykker eller knekkebrød"
+   }
+  ],
+  "kategorier": [
+   "Frokost",
+   "Lønsj",
+   "Matpakke"
+  ],
+  "kilde": "",
+  "metode": "",
+  "naering": {},
+  "navn": "Brødmat",
+  "notater": "",
+  "porsjoner": 1,
+  "tid": 5,
+  "varianter": [
+   {
+    "bilde": {
+     "fokus": {
+      "x0": 0.16,
+      "x1": 0.84,
+      "y0": 0.04,
+      "y1": 0.96
+     },
+     "id": "images/brodmat-egg.jpg",
+     "url": "images/brodmat-egg.jpg"
+    },
+    "brod": "Rundstykker",
+    "brodInfo": {
+     "naering": {
+      "fett": 2,
+      "fiber": 4,
+      "karbo": 30,
+      "kcal": 177,
+      "protein": 6
+     },
+     "navn": "Fullkorn Møllehjul, 68 g"
+    },
+    "id": "v-egg-majo",
+    "ingredienser": [
+     {
+      "enhet": "g",
+      "mengde": 121.5,
+      "merknad": "bløtkokt, ca. 2 stk",
+      "naering": {
+       "fett": 12,
+       "fiber": 0,
+       "karbo": 1,
+       "kcal": 168,
+       "protein": 15
+      },
+      "navn": "Egg",
+      "sek": "Meieri & egg"
+     },
+     {
+      "enhet": "g",
+      "mengde": 10,
+      "merknad": "lett",
+      "naering": {
+       "fett": 4,
+       "fiber": 0,
+       "karbo": 1,
+       "kcal": 39,
+       "protein": 0
+      },
+      "navn": "Majones",
+      "sek": "Sauser & krydder"
+     },
+     {
+      "enhet": "g",
+      "mengde": 4,
+      "naering": {
+       "fett": 0,
+       "fiber": 0,
+       "karbo": 2,
+       "kcal": 9,
+       "protein": 0
+      },
+      "navn": "Balsamicoglaze",
+      "sek": "Sauser & krydder"
+     }
+    ],
+    "merknad": "Næringsinnholdet gjelder med 1 rundstykke",
+    "naering": {
+     "fett": 18,
+     "fiber": 4,
+     "karbo": 34,
+     "kcal": 393,
+     "protein": 21
+    },
+    "navn": "Egg, majones og balsamicoglaze",
+    "passerMed": "fruktsalat"
+   },
+   {
+    "brod": "Rundstykker",
+    "id": "v-cottage",
+    "ingredienser": [
+     {
+      "navn": "Cottage cheese",
+      "sek": "Meieri & egg"
+     },
+     {
+      "navn": "Honning",
+      "sek": "Tørrvarer"
+     },
+     {
+      "navn": "Chiliflak",
+      "sek": "Sauser & krydder"
+     },
+     {
+      "navn": "Kyllingskinke",
+      "sek": "Kjøtt & fisk"
+     },
+     {
+      "navn": "Agurk",
+      "sek": "Frukt & grønt"
+     }
+    ],
+    "navn": "Cottage cheese, honning og kyllingskinke"
+   },
+   {
+    "brod": "Grove knekkebrød",
+    "id": "v-jarlsberg",
+    "ingredienser": [
+     {
+      "navn": "Jarlsberg",
+      "sek": "Meieri & egg"
+     },
+     {
+      "navn": "Agurk",
+      "sek": "Frukt & grønt"
+     },
+     {
+      "navn": "Krydder",
+      "sek": "Sauser & krydder",
+      "valgfri": true
+     }
+    ],
+    "merknad": "Verksted-favoritt",
+    "navn": "Jarlsberg og agurk"
+   },
+   {
+    "brod": "Brødskiver",
+    "id": "v-toast-seb",
+    "ingredienser": [
+     {
+      "navn": "Aioli",
+      "sek": "Sauser & krydder"
+     },
+     {
+      "navn": "Ketchup",
+      "sek": "Sauser & krydder"
+     },
+     {
+      "navn": "Syltet rødløk",
+      "sek": "Frukt & grønt"
+     },
+     {
+      "navn": "Ost",
+      "sek": "Meieri & egg"
+     },
+     {
+      "navn": "Skinke",
+      "sek": "Kjøtt & fisk",
+      "valgfri": true
+     }
+    ],
+    "navn": "Toast à la Seb"
+   }
+  ]
+ },
+ "cookies": {
+  "ingredienser": [
+   {
+    "enhet": "g",
+    "mengde": 225,
+    "navn": "Smør",
+    "sek": "Meieri & egg"
+   },
+   {
+    "enhet": "g",
+    "mengde": 150,
+    "navn": "Sukker",
+    "sek": "Bakevarer"
+   },
+   {
+    "enhet": "g",
+    "mengde": 150,
+    "navn": "Brunt sukker",
+    "sek": "Bakevarer"
+   },
+   {
+    "enhet": "stk",
+    "mengde": 2,
+    "merknad": "store",
+    "navn": "Egg",
+    "sek": "Meieri & egg"
+   },
+   {
+    "enhet": "ts",
+    "mengde": 1,
+    "navn": "Vaniljeekstrakt",
+    "sek": "Bakevarer"
+   },
+   {
+    "enhet": "ts",
+    "mengde": 1,
+    "navn": "Natron",
+    "sek": "Bakevarer"
+   },
+   {
+    "enhet": "g",
+    "mengde": 320,
+    "navn": "Hvetemel",
+    "sek": "Bakevarer"
+   },
+   {
+    "enhet": "g",
+    "mengde": 350,
+    "navn": "Sjokoladebiter",
+    "sek": "Bakevarer"
+   }
+  ],
+  "kategorier": [
+   "Dessert",
+   "Snacks"
+  ],
+  "kilde": "",
+  "metode": "",
+  "naering": {},
+  "navn": "Cookies med sjokoladebiter",
+  "notater": "Gir 36 cookies à ca. 37 g.\nSkal du lage bare én: visp et helt egg og vei ut 3 g.",
+  "porsjoner": 36
+ },
+ "fruktsalat": {
+  "bilde": {
+   "fokus": {
+    "x0": 0.14,
+    "x1": 0.86,
+    "y0": 0.26,
+    "y1": 0.8
+   },
+   "id": "images/fruktsalat.jpg",
+   "url": "images/fruktsalat.jpg"
+  },
+  "ingredienser": [
+   {
+    "enhet": "g",
+    "mengde": 132,
+    "merknad": "ca. 1 stk",
+    "naering": {
+     "fett": 0,
+     "fiber": 4,
+     "karbo": 26,
+     "kcal": 122,
+     "protein": 2
+    },
+    "navn": "Banan",
+    "sek": "Frukt & grønt"
+   },
+   {
+    "enhet": "g",
+    "mengde": 82,
+    "merknad": "ca. 1 stk",
+    "naering": {
+     "fett": 1,
+     "fiber": 2,
+     "karbo": 8,
+     "kcal": 48,
+     "protein": 1
+    },
+    "navn": "Kiwi",
+    "sek": "Frukt & grønt"
+   }
+  ],
+  "kategorier": [
+   "Frokost",
+   "Brønsj",
+   "Lønsj",
+   "Snacks"
+  ],
+  "kilde": "",
+  "metode": "",
+  "naering": {
+   "fett": 1,
+   "fiber": 6,
+   "karbo": 34,
+   "kcal": 170,
+   "protein": 3
+  },
+  "navn": "Fruktsalat med banan og kiwi",
+  "notater": "",
+  "porsjoner": 1,
+  "tags": [
+   "Easy"
+  ],
+  "tid": 5
+ },
+ "kakaokjeks": {
+  "ingredienser": [],
+  "kategorier": [
+   "Dessert"
+  ],
+  "kilde": "",
+  "metode": "",
+  "naering": {},
+  "navn": "Kakaokjeks",
+  "notater": "Deigen tåler frysing i 2–3 måneder, gjerne fryst i porsjoner (én porsjon = 8 stenger), og tines i kjøleskap over natten. I kjøleskap bør den stekes innen 2–3 dager på grunn av rått egg og bakepulver som mister kraft over tid.",
+  "porsjoner": 1
+ },
+ "n-aglio-olio": {
+  "ingredienser": [
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Spaghetti"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Hvitløk"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Bladpersille"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Parmesan",
+    "sek": "Meieri & egg"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Chiliflak"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Olivenolje",
+    "sek": "Tørrvarer"
+   }
+  ],
+  "kategorier": [
+   "Middag"
+  ],
+  "kilde": "Notion",
+  "metode": "",
+  "naering": {},
+  "navn": "Aglio e olio",
+  "notater": "",
+  "porsjoner": 1,
+  "tid": 15
+ },
+ "n-arrabiata": {
+  "ingredienser": [
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Spaghetti"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Hvitløk"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Cherrytomater"
+   },
+   {
+    "enhet": "stk",
+    "mengde": 0.5,
+    "navn": "Paprika"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Rød pesto"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Parmesan",
+    "sek": "Meieri & egg"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Chiliflak"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Olivenolje",
+    "sek": "Tørrvarer"
+   }
+  ],
+  "kategorier": [
+   "Middag"
+  ],
+  "kilde": "Notion",
+  "metode": "",
+  "naering": {},
+  "navn": "Pasta arrabiata",
+  "notater": "",
+  "porsjoner": 1,
+  "tid": 15
+ },
+ "n-asparges": {
+  "ingredienser": [
+   {
+    "enhet": "stk",
+    "mengde": 16,
+    "navn": "Grønn asparges",
+    "sek": "Frukt & grønt"
+   },
+   {
+    "enhet": "ss",
+    "gruppe": "Sitronolje",
+    "mengde": 4,
+    "navn": "Olivenolje",
+    "sek": "Tørrvarer"
+   },
+   {
+    "enhet": "stk",
+    "gruppe": "Sitronolje",
+    "mengde": 1,
+    "merknad": "saften",
+    "navn": "Sitron"
+   },
+   {
+    "enhet": "ts",
+    "gruppe": "Sitronolje",
+    "mengde": 1,
+    "navn": "Salt",
+    "sek": "Sauser & krydder"
+   },
+   {
+    "enhet": "ts",
+    "gruppe": "Sitronolje",
+    "mengde": 1,
+    "navn": "Kvernet pepper",
+    "sek": "Sauser & krydder",
+    "vare": "Pepper"
+   }
+  ],
+  "kategorier": [
+   "Lønsj",
+   "Forretter"
+  ],
+  "kilde": "https://www.matprat.no/oppskrifter/sunn/grillet-asparges-med-sitronolje/",
+  "metode": "Skjær av nederste 2 cm på aspargesen. Lag oljen og dypp aspargesen i. Grill aspargesen til den blir gyllen, 3–4 min ish. Dryss resten av oljen over og server.",
+  "naering": {},
+  "navn": "Grillet asparges med sitronolje",
+  "notater": "",
+  "porsjoner": 1,
+  "tags": [
+   "Easy"
+  ],
+  "tid": 30
+ },
+ "n-bolognese-tobias": {
+  "ingredienser": [
+   {
+    "enhet": "stk",
+    "mengde": 0.5,
+    "merknad": "pakke",
+    "navn": "Kjøttdeig"
+   },
+   {
+    "enhet": "stk",
+    "mengde": 1,
+    "merknad": "boks, gjerne San Marzano",
+    "navn": "Tomater",
+    "sek": "Tørrvarer"
+   },
+   {
+    "enhet": "stk",
+    "mengde": 0.5,
+    "navn": "Løk"
+   },
+   {
+    "enhet": "fedd",
+    "mengde": 4,
+    "navn": "Hvitløk"
+   },
+   {
+    "enhet": "stk",
+    "mengde": 1,
+    "merknad": "lættis",
+    "navn": "Chili",
+    "sek": "Frukt & grønt"
+   },
+   {
+    "enhet": "stk",
+    "mengde": 1,
+    "merknad": "medium",
+    "navn": "Gulrot"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "merknad": "litt",
+    "navn": "Selleri",
+    "sek": "Frukt & grønt"
+   },
+   {
+    "enhet": "stk",
+    "mengde": 1,
+    "navn": "Stjerneanis",
+    "sek": "Sauser & krydder"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "merknad": "etter eget valg eller behov",
+    "navn": "Pasta"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Parmesan",
+    "sek": "Meieri & egg"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Basilikum"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Rødvin",
+    "sek": "Annet",
+    "valgfri": true
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Olivenolje",
+    "sek": "Tørrvarer"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Smør",
+    "sek": "Meieri & egg"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Salt",
+    "sek": "Sauser & krydder"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Pepper",
+    "sek": "Sauser & krydder"
+   }
+  ],
+  "kategorier": [
+   "Middag"
+  ],
+  "kilde": "Notion",
+  "metode": "Soffritto:\nVarm olivenolje i en gryte og varm en litt stor panne (ikke teflon) til kjøttdeig. Kutt og stek løk, hvitløk og chili til løken har mistet litt farge, ikke lenge. Tilsett tomater (knus dem hvis de er hele), stjerneanis, raspet gulrot og raspet selleri.\nSamtidig steker du kjøttdeig på medium høy varme uten noe olje i pannen (!).\nNår kjøttdeigen er klar og har brent seg litt i bunnen, heller du heeele sausen over i pannen og skraper bunnen slik at du får opp the good stuff som har satt seg fast. Du kan eventuelt smekke litt rødvin i kjøttdeigen og bruke det til å skrape bunnen, opp til deg!\nHa sausen tilbake i kjelen. Herfra kan det småputre i timesvis, blir bare bedre og bedre utover. Smak til med salt og pepper. Når pastaen er ferdig, er det også digg å blande en liten kopp av pastavannet i sausen!\n\nPasta:\nKok pasta! Gjerne en god en! Smak på den jevnlig slik at du får den al dente, med litt tyggemotstand, og ta den av bittelitt før du tror den skal av. Sil vannet og tilsett litt smør, pepper og olivenolje.\n\nDander og kjør på med parmesan og basilikum på toppen!",
+  "naering": {},
+  "navn": "Bolognese à la Tobias (ish)",
+  "notater": "Også på lista: god stemning.",
+  "porsjoner": 2,
+  "tags": [
+   "Special occasion"
+  ],
+  "tid": 60
+ },
+ "n-carbonara": {
+  "ingredienser": [
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Tagliatelle",
+    "sek": "Tørrvarer"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Fløte"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Bacon"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Parmesan",
+    "sek": "Meieri & egg"
+   }
+  ],
+  "kategorier": [
+   "Middag"
+  ],
+  "kilde": "Notion",
+  "metode": "",
+  "naering": {},
+  "navn": "Carbonara",
+  "notater": "",
+  "porsjoner": 1,
+  "tid": 20
+ },
+ "n-cheap-green-curry": {
+  "ingredienser": [
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Risnudler"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Gulrot"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Hodekål",
+    "sek": "Frukt & grønt"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Green curry paste"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "merknad": "etter behov",
+    "navn": "Krydder",
+    "sek": "Sauser & krydder",
+    "valgfri": true
+   }
+  ],
+  "kategorier": [
+   "Middag"
+  ],
+  "kilde": "Notion",
+  "metode": "Stek veggies mens nudlene koker.\nHiv curry paste på nudler og gønn oppi litt vann.\nHiv oppi nudlene når de er kokt og silt og skylt (jææævla sticky hvis de ikke skylles).\nTadaaaa, smud liten snack dinner til ikke så mange spenn 💰🤝🏼",
+  "naering": {},
+  "navn": "Cheap-Ass Green Curry",
+  "notater": "",
+  "porsjoner": 1,
+  "tid": 15
+ },
+ "n-chili-con-carne": {
+  "ingredienser": [
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Kjøttdeig"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Chilibønner",
+    "sek": "Tørrvarer"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Kikerter",
+    "sek": "Tørrvarer"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Hakket tomat",
+    "sek": "Tørrvarer"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Tomatpuré",
+    "sek": "Tørrvarer"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Grønn paprika"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Løk"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Hvitløk"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Gulrot"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Spisskummen",
+    "sek": "Sauser & krydder"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Stjerneanis",
+    "sek": "Sauser & krydder"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Chilipulver"
+   }
+  ],
+  "kategorier": [
+   "Middag"
+  ],
+  "kilde": "Notion",
+  "metode": "",
+  "naering": {},
+  "navn": "Chili con carne",
+  "notater": "",
+  "porsjoner": 1,
+  "tid": 60
+ },
+ "n-feng-shui-pasta": {
+  "ingredienser": [
+   {
+    "enhet": "stk",
+    "mengde": 8,
+    "navn": "Lasagneplater",
+    "sek": "Tørrvarer"
+   },
+   {
+    "enhet": "stk",
+    "mengde": 5,
+    "merknad": "store",
+    "navn": "Sjampinjong"
+   },
+   {
+    "enhet": "stk",
+    "mengde": 1,
+    "navn": "Purre",
+    "sek": "Frukt & grønt"
+   },
+   {
+    "enhet": "fedd",
+    "mengde": 1,
+    "navn": "Hvitløk"
+   },
+   {
+    "enhet": "stk",
+    "mengde": 0.75,
+    "merknad": "pakke",
+    "navn": "Fløte"
+   },
+   {
+    "enhet": "stk",
+    "mengde": 0.75,
+    "merknad": "pakke",
+    "navn": "Kyllingkraft",
+    "sek": "Sauser & krydder"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "merknad": "litt",
+    "navn": "Hvitvin",
+    "sek": "Annet"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "merknad": "litt saft",
+    "navn": "Sitron"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Balsamico",
+    "sek": "Sauser & krydder"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "merknad": "gjerne fersk",
+    "navn": "Estragon",
+    "sek": "Frukt & grønt"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Kajennepepper"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Salt",
+    "sek": "Sauser & krydder"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Pepper",
+    "sek": "Sauser & krydder"
+   }
+  ],
+  "kategorier": [
+   "Middag"
+  ],
+  "kilde": "Notion",
+  "metode": "",
+  "naering": {},
+  "navn": "Feng Shui Pasta",
+  "notater": "",
+  "porsjoner": 1,
+  "tid": 60
+ },
+ "n-fergesalat": {
+  "ingredienser": [
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Reker"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "merknad": "i skiver",
+    "navn": "Egg"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Salat"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Agurk"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Rødløk"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Paprika"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Sitron"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Pestovinaigrette"
+   }
+  ],
+  "kategorier": [
+   "Matpakke"
+  ],
+  "kilde": "Notion",
+  "metode": "",
+  "naering": {},
+  "navn": "Fergesalat",
+  "notater": "",
+  "porsjoner": 1,
+  "tags": [
+   "Kald"
+  ],
+  "tid": 15
+ },
+ "n-fiskeburger": {
+  "ingredienser": [
+   {
+    "enhet": "",
+    "mengde": null,
+    "merknad": "ferdige",
+    "navn": "Fiskeburger av torsk og hyse",
+    "sek": "Frys"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Burgerbrød"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Salat"
+   },
+   {
+    "enhet": "",
+    "gruppe": "Saus",
+    "mengde": null,
+    "navn": "Avokado"
+   },
+   {
+    "enhet": "",
+    "gruppe": "Saus",
+    "mengde": null,
+    "navn": "Chili",
+    "sek": "Frukt & grønt"
+   },
+   {
+    "enhet": "",
+    "gruppe": "Saus",
+    "mengde": null,
+    "navn": "Lime"
+   },
+   {
+    "enhet": "",
+    "gruppe": "Saus",
+    "mengde": null,
+    "navn": "Aioli",
+    "sek": "Sauser & krydder"
+   },
+   {
+    "enhet": "",
+    "gruppe": "Saus",
+    "mengde": null,
+    "navn": "Crème fraîche"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "merknad": "til steking",
+    "navn": "Smør",
+    "sek": "Meieri & egg"
+   }
+  ],
+  "kategorier": [
+   "Middag"
+  ],
+  "kilde": "Notion",
+  "metode": "Bland avokado, chili, lime, aioli og crème fraîche til nicenesssaus, lag en burger for faen.",
+  "naering": {},
+  "navn": "Fiskeburger",
+  "notater": "",
+  "porsjoner": 1,
+  "tid": 20
+ },
+ "n-franskmannpasta": {
+  "ingredienser": [
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Tagliatelle",
+    "sek": "Tørrvarer"
+   },
+   {
+    "enhet": "",
+    "gruppe": "Sausen (lages på tallerkenen)",
+    "mengde": null,
+    "navn": "Eggeplomme"
+   },
+   {
+    "enhet": "",
+    "gruppe": "Sausen (lages på tallerkenen)",
+    "mengde": null,
+    "navn": "Olivenolje",
+    "sek": "Tørrvarer"
+   },
+   {
+    "enhet": "",
+    "gruppe": "Sausen (lages på tallerkenen)",
+    "mengde": null,
+    "navn": "Parmesan",
+    "sek": "Meieri & egg"
+   },
+   {
+    "enhet": "",
+    "gruppe": "Sausen (lages på tallerkenen)",
+    "mengde": null,
+    "merknad": "revet",
+    "navn": "Hvitløk"
+   },
+   {
+    "enhet": "",
+    "gruppe": "Sausen (lages på tallerkenen)",
+    "mengde": null,
+    "navn": "Persille"
+   },
+   {
+    "enhet": "",
+    "gruppe": "Sausen (lages på tallerkenen)",
+    "mengde": null,
+    "navn": "Krydder",
+    "sek": "Sauser & krydder",
+    "valgfri": true
+   }
+  ],
+  "kategorier": [
+   "Middag"
+  ],
+  "kilde": "Notion",
+  "metode": "Sausen lages på tallerkenen, pastaen hives oppå.",
+  "naering": {},
+  "navn": "Franskmannpasta",
+  "notater": "",
+  "porsjoner": 1,
+  "tid": 10
+ },
+ "n-frokostpannekaker": {
+  "ingredienser": [
+   {
+    "enhet": "g",
+    "mengde": 40,
+    "navn": "Havregryn"
+   },
+   {
+    "enhet": "stk",
+    "mengde": 1,
+    "navn": "Egg"
+   },
+   {
+    "enhet": "ss",
+    "mengde": 2,
+    "navn": "Cottage cheese"
+   },
+   {
+    "enhet": "stk",
+    "mengde": 0.5,
+    "navn": "Banan"
+   },
+   {
+    "enhet": "ts",
+    "mengde": 0.5,
+    "navn": "Bakepulver"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "merknad": "bittelitt, bare nok til at røra blir en røre uten å bli for våt",
+    "navn": "Melk"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "merknad": "en klype",
+    "navn": "Salt",
+    "sek": "Sauser & krydder"
+   }
+  ],
+  "kategorier": [
+   "Frokost",
+   "Lønsj",
+   "Brønsj"
+  ],
+  "kilde": "Notion",
+  "metode": "Sleng alt oppi en bolle, mos bananen, blande blande.\nFordel røra mellom tre klumper i stekepanna og stek til de blir nice.",
+  "naering": {},
+  "navn": "Frokostpannekaker",
+  "notater": "",
+  "porsjoner": 1,
+  "tags": [
+   "Easy"
+  ],
+  "tid": 15
+ },
+ "n-green-curry": {
+  "ingredienser": [
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Green curry paste"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Risnudler"
+   },
+   {
+    "enhet": "",
+    "gruppe": "Grønnsaker",
+    "mengde": null,
+    "navn": "Gulrot"
+   },
+   {
+    "enhet": "",
+    "gruppe": "Grønnsaker",
+    "mengde": null,
+    "navn": "Grønn paprika"
+   },
+   {
+    "enhet": "",
+    "gruppe": "Grønnsaker",
+    "mengde": null,
+    "navn": "Hodekål",
+    "sek": "Frukt & grønt"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Kylling eller scampi",
+    "sek": "Kjøtt & fisk"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "merknad": "eller vann",
+    "navn": "Kokosmelk",
+    "sek": "Tørrvarer"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Peanøtter"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Koriander"
+   }
+  ],
+  "kategorier": [
+   "Middag"
+  ],
+  "kilde": "Notion",
+  "metode": "",
+  "naering": {},
+  "navn": "Green curry etellerannet",
+  "notater": "",
+  "porsjoner": 1,
+  "tid": 35
+ },
+ "n-grillet-ananas": {
+  "ingredienser": [
+   {
+    "enhet": "stk",
+    "mengde": 1,
+    "merknad": "hel",
+    "navn": "Ananas",
+    "sek": "Frukt & grønt"
+   },
+   {
+    "enhet": "ss",
+    "mengde": 5,
+    "navn": "Sukker",
+    "sek": "Bakevarer"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Vaniljestang"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Smør",
+    "sek": "Meieri & egg"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Fløte"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Kinesisk femkrydder",
+    "sek": "Sauser & krydder"
+   }
+  ],
+  "kategorier": [
+   "Dessert"
+  ],
+  "kilde": "Notion",
+  "metode": "",
+  "naering": {},
+  "navn": "Grillet ananas med krydret karamell",
+  "notater": "",
+  "porsjoner": 1,
+  "tid": 30
+ },
+ "n-juicy-kylling": {
+  "ingredienser": [
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Kylling"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Ris"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Sauspose"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Grønnsaker",
+    "sek": "Frukt & grønt"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "merknad": "avhengig av saus",
+    "navn": "Melk",
+    "valgfri": true
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "merknad": "avhengig av saus",
+    "navn": "Smør",
+    "sek": "Meieri & egg"
+   }
+  ],
+  "kategorier": [
+   "Middag"
+  ],
+  "kilde": "Notion",
+  "metode": "",
+  "naering": {},
+  "navn": "Juicy kyckling med sås",
+  "notater": "",
+  "porsjoner": 1,
+  "tid": 30
+ },
+ "n-lo-mein": {
+  "ingredienser": [
+   {
+    "enhet": "g",
+    "mengde": 115,
+    "merknad": "½ pakke",
+    "navn": "Kinesiske nudler"
+   },
+   {
+    "enhet": "stk",
+    "mengde": 0.5,
+    "merknad": "gul, i tynne skiver",
+    "navn": "Løk"
+   },
+   {
+    "enhet": "fedd",
+    "mengde": 2,
+    "merknad": "i tynne skiver",
+    "navn": "Hvitløk"
+   },
+   {
+    "enhet": "stk",
+    "mengde": 2,
+    "merknad": "revet, ca. 2,5 dl",
+    "navn": "Gulrot"
+   },
+   {
+    "enhet": "stk",
+    "mengde": 1,
+    "merknad": "i tynne strimler",
+    "navn": "Paprika"
+   },
+   {
+    "enhet": "g",
+    "mengde": 100,
+    "navn": "Sukkererter",
+    "sek": "Frukt & grønt"
+   },
+   {
+    "enhet": "ss",
+    "gruppe": "Saus",
+    "mengde": 1,
+    "navn": "Østerssaus"
+   },
+   {
+    "enhet": "ts",
+    "gruppe": "Saus",
+    "mengde": 0.5,
+    "navn": "Sesamolje"
+   },
+   {
+    "enhet": "ss",
+    "gruppe": "Saus",
+    "mengde": 1,
+    "navn": "Mørk soyasaus"
+   },
+   {
+    "enhet": "ss",
+    "gruppe": "Saus",
+    "mengde": 1,
+    "merknad": "lys/vanlig",
+    "navn": "Soyasaus"
+   },
+   {
+    "enhet": "ss",
+    "mengde": 1.5,
+    "merknad": "nøytral",
+    "navn": "Olje",
+    "sek": "Tørrvarer"
+   }
+  ],
+  "kategorier": [
+   "Middag"
+  ],
+  "kilde": "https://www.forkinthekitchen.com/vegetable-lo-mein-for-two/",
+  "metode": "1. Kok opp en stor kjele med vann. Kok nudlene i 1–2 minutter og rør så de løsner. Sil, skyll og sett til side.\n2. Visp sammen østerssaus, sesamolje og begge soyasausene i en liten bolle.\n3. Varm oljen i en wok på middels varme. Stek løken i 4–5 minutter til den er myk. Tilsett hvitløk og rør i 1 minutt. Tilsett gulrot, paprika og sukkererter og stek i 4–5 minutter til de er møre.\n4. Tilsett nudlene og sausen og rør rundt. Stek videre i 2 minutter til nudlene er gjennomvarme og sausen er jevnt fordelt.",
+  "naering": {},
+  "navn": "Vegetable lo mein for two",
+  "notater": "Mengdene er regnet om fra amerikanske mål (ounces og cups).",
+  "porsjoner": 2
+ },
+ "n-lokksuppe": {
+  "ingredienser": [],
+  "kategorier": [],
+  "kilde": "Notion",
+  "metode": "",
+  "naering": {},
+  "navn": "Fransk løksuppe",
+  "notater": "Må fylles ut. I Notion står det bare «kommer!».",
+  "porsjoner": 1
+ },
+ "n-overnight-oats": {
+  "ingredienser": [
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Havregryn"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Chiafrø"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "merknad": "til topp",
+    "navn": "Melk"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Bær"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Honning",
+    "sek": "Tørrvarer"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Salt",
+    "sek": "Sauser & krydder"
+   }
+  ],
+  "kategorier": [
+   "Frokost",
+   "Matpakke"
+  ],
+  "kilde": "Notion",
+  "metode": "Bland alt utenom melk i et glass og rist sammen, litt melk på topp til slutt. Står kaldt over natten.",
+  "naering": {},
+  "navn": "Overnight oats",
+  "notater": "",
+  "porsjoner": 1,
+  "tags": [
+   "Easy",
+   "Kald"
+  ],
+  "tid": 5
+ },
+ "n-pad-thai": {
+  "ingredienser": [
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Nudler"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Strimlet kylling"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Egg"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Hodekål",
+    "sek": "Frukt & grønt"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Pad thai-saus"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Lime"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Peanøtter"
+   }
+  ],
+  "kategorier": [
+   "Middag"
+  ],
+  "kilde": "Notion",
+  "metode": "",
+  "naering": {},
+  "navn": "Pad Thai",
+  "notater": "",
+  "porsjoner": 1,
+  "tid": 20
+ },
+ "n-pasta-diavola": {
+  "ingredienser": [
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Pasta"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Hakket tomat",
+    "sek": "Tørrvarer"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Tomatpuré",
+    "sek": "Tørrvarer"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Hakket salami",
+    "sek": "Kjøtt & fisk"
+   },
+   {
+    "enhet": "stk",
+    "mengde": 1,
+    "merknad": "kule, i midten av gryta",
+    "navn": "Mozzarella",
+    "sek": "Meieri & egg"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Chili",
+    "sek": "Frukt & grønt"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Basilikum"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "merknad": "til servering",
+    "navn": "Parmesan",
+    "sek": "Meieri & egg"
+   }
+  ],
+  "kategorier": [
+   "Middag"
+  ],
+  "kilde": "Notion",
+  "metode": "Pasta i gryte, nok vann til å nesten dekke. Ha i samtlige ingredienser. Kok opp og server med parmesan. Jævla rart, men kan bli sjukt nice!",
+  "naering": {},
+  "navn": "Pasta diavola",
+  "notater": "",
+  "porsjoner": 1,
+  "tid": 40
+ },
+ "n-pg": {
+  "ingredienser": [
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Skinnfrie kjøttpølser"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Makaroni",
+    "sek": "Tørrvarer"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Pastasaus"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Revet ost",
+    "sek": "Meieri & egg"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "merknad": "noe nice",
+    "navn": "Krydder",
+    "sek": "Sauser & krydder",
+    "valgfri": true
+   }
+  ],
+  "kategorier": [
+   "Middag"
+  ],
+  "kilde": "Notion",
+  "metode": "1. Kapp opp pølser og stek.\n2. Schmell på no pastasaus.\n3. Kok makaroni elns.\n4. Sleng makaroni i ildfast jævel.\n5. Hiv over korv og saus.\n6. Riv helvetes mye ost og sleng på.\n7. Krydre med noe nice.\n8. 20-ish min på sånn 200–250 grader.",
+  "naering": {},
+  "navn": "PG",
+  "notater": "",
+  "porsjoner": 1,
+  "tags": [
+   "Easy"
+  ],
+  "tid": 30
+ },
+ "n-red-curry": {
+  "ingredienser": [
+   {
+    "enhet": "stk",
+    "mengde": 2,
+    "navn": "Kyllingfilet"
+   },
+   {
+    "enhet": "stk",
+    "mengde": 1,
+    "navn": "Red curry krydderpose",
+    "sek": "Sauser & krydder"
+   },
+   {
+    "enhet": "stk",
+    "mengde": 1,
+    "merknad": "hel pakke",
+    "navn": "Risnudler"
+   },
+   {
+    "enhet": "stk",
+    "mengde": 0.5,
+    "navn": "Paprika"
+   },
+   {
+    "enhet": "stk",
+    "mengde": 0.5,
+    "navn": "Brokkoli"
+   },
+   {
+    "enhet": "stk",
+    "mengde": 0.5,
+    "navn": "Chili",
+    "sek": "Frukt & grønt"
+   },
+   {
+    "enhet": "g",
+    "mengde": 250,
+    "navn": "Kokosmelk",
+    "sek": "Tørrvarer"
+   },
+   {
+    "enhet": "",
+    "gruppe": "Pynt",
+    "mengde": null,
+    "navn": "Koriander",
+    "valgfri": true
+   },
+   {
+    "enhet": "",
+    "gruppe": "Pynt",
+    "mengde": null,
+    "navn": "Sesamfrø",
+    "valgfri": true
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "merknad": "til kyllingen",
+    "navn": "Salt",
+    "sek": "Sauser & krydder"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "merknad": "til kyllingen",
+    "navn": "Pepper",
+    "sek": "Sauser & krydder"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "merknad": "til kyllingen",
+    "navn": "Chiliflak",
+    "sek": "Sauser & krydder"
+   }
+  ],
+  "kategorier": [
+   "Middag"
+  ],
+  "kilde": "Notion",
+  "metode": "- På med ovn 180–200 °C\n- På med stekepanne\n- Krydre kyckling, SP & chili\n- Kyckling i pannan, 2 min på hver side elns\n- Kapp veggies\n- Kyckling inn i ovnen. TIMER 20 MIN\n- Veggies i pannan\n- Krydderpåse, kokosmelk og 1 dl vann i pannan\n- Få god kok i pannan\n- Når det er ca. 10 min igjen på timeren, kok opp noe wasser\n- Noodles skal soake i vann i 3 min, så skylles i kaldt vann\n- Kyckling ut, kapp kapp, hiv i pannan\n- Plate dat shiet, pønt på toppen",
+  "naering": {},
+  "navn": "Red curry etellerannet",
+  "notater": "Tid: 30–45 min.",
+  "porsjoner": 2,
+  "tid": 30
+ },
+ "n-rodbetburger": {
+  "ingredienser": [
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Burgerbrød"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "merknad": "ferdige",
+    "navn": "Rødbetpatties",
+    "sek": "Frys"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Salat"
+   },
+   {
+    "enhet": "",
+    "gruppe": "Saus",
+    "mengde": null,
+    "navn": "Crème fraîche"
+   },
+   {
+    "enhet": "",
+    "gruppe": "Saus",
+    "mengde": null,
+    "navn": "Avokado"
+   },
+   {
+    "enhet": "",
+    "gruppe": "Saus",
+    "mengde": null,
+    "navn": "Lime"
+   },
+   {
+    "enhet": "",
+    "gruppe": "Saus",
+    "mengde": null,
+    "navn": "Chilimayo"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "merknad": "til steking",
+    "navn": "Smør",
+    "sek": "Meieri & egg"
+   }
+  ],
+  "kategorier": [
+   "Middag"
+  ],
+  "kilde": "Notion",
+  "metode": "Lag en jævla burger da. Bare med rødbeter jeez.\nMiks crème fraîche, avokado, lime og chilimayo sammen til en nice saus.",
+  "naering": {},
+  "navn": "Rødbetburger (ez edition)",
+  "notater": "",
+  "porsjoner": 1,
+  "tid": 20
+ },
+ "n-sashimi-ponzu": {
+  "ingredienser": [
+   {
+    "enhet": "g",
+    "gruppe": "Sashimi",
+    "mengde": 200,
+    "merknad": "per person",
+    "navn": "Laks, lean back loin",
+    "sek": "Kjøtt & fisk"
+   },
+   {
+    "enhet": "dl",
+    "gruppe": "Ponzusaus",
+    "mengde": 0.5,
+    "navn": "Soyasaus"
+   },
+   {
+    "enhet": "ss",
+    "gruppe": "Ponzusaus",
+    "mengde": 1,
+    "navn": "Akasiehonning",
+    "sek": "Tørrvarer"
+   },
+   {
+    "enhet": "ss",
+    "gruppe": "Ponzusaus",
+    "mengde": 1,
+    "navn": "Riseddik"
+   },
+   {
+    "enhet": "fedd",
+    "gruppe": "Ponzusaus",
+    "mengde": 1,
+    "navn": "Hvitløk"
+   },
+   {
+    "enhet": "ss",
+    "gruppe": "Ponzusaus",
+    "mengde": 1,
+    "navn": "Ingefær"
+   },
+   {
+    "enhet": "stk",
+    "gruppe": "Ponzusaus",
+    "mengde": 0.5,
+    "navn": "Lime"
+   },
+   {
+    "enhet": "stk",
+    "gruppe": "Ponzusaus",
+    "mengde": 1,
+    "merknad": "½ til saus, ½ til salat",
+    "navn": "Rød chili",
+    "sek": "Frukt & grønt"
+   },
+   {
+    "enhet": "",
+    "gruppe": "Ponzusaus",
+    "mengde": null,
+    "merknad": "10 stilker til saus + litt til salat",
+    "navn": "Koriander"
+   },
+   {
+    "enhet": "stk",
+    "gruppe": "Mangosalat",
+    "mengde": 1,
+    "navn": "Mango",
+    "sek": "Frukt & grønt"
+   },
+   {
+    "enhet": "stk",
+    "gruppe": "Mangosalat",
+    "mengde": 1,
+    "navn": "Avokado"
+   },
+   {
+    "enhet": "stk",
+    "gruppe": "Mangosalat",
+    "mengde": 0.5,
+    "merknad": "bunt",
+    "navn": "Vårløk"
+   },
+   {
+    "enhet": "ss",
+    "gruppe": "Mangosalat",
+    "mengde": 0.5,
+    "navn": "Sesamfrø"
+   }
+  ],
+  "kategorier": [
+   "Middag",
+   "Forretter"
+  ],
+  "kilde": "Notion",
+  "metode": "",
+  "naering": {},
+  "navn": "Sashimi med ponzu",
+  "notater": "Fisken er oppgitt per person. Saus og salat er oppgitt for hele oppskriften.",
+  "porsjoner": 1,
+  "tags": [
+   "Kald",
+   "Special occasion"
+  ],
+  "tid": 60
+ },
+ "n-shakshuka": {
+  "ingredienser": [
+   {
+    "enhet": "stk",
+    "mengde": 1,
+    "navn": "Løk"
+   },
+   {
+    "enhet": "stk",
+    "mengde": 0.5,
+    "navn": "Paprika"
+   },
+   {
+    "enhet": "fedd",
+    "mengde": 3,
+    "navn": "Hvitløk"
+   },
+   {
+    "enhet": "stk",
+    "mengde": 1,
+    "merknad": "boks",
+    "navn": "Knuste tomater",
+    "sek": "Tørrvarer"
+   },
+   {
+    "enhet": "ts",
+    "mengde": 1,
+    "navn": "Røkt paprika",
+    "sek": "Sauser & krydder"
+   },
+   {
+    "enhet": "ts",
+    "mengde": 1,
+    "navn": "Kajennepepper"
+   },
+   {
+    "enhet": "stk",
+    "mengde": 3,
+    "navn": "Egg"
+   },
+   {
+    "enhet": "stk",
+    "mengde": 0.5,
+    "navn": "Fetaost"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "merknad": "til topping",
+    "navn": "Bladpersille"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "merknad": "til siden",
+    "navn": "Rømme",
+    "valgfri": true
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "merknad": "til siden",
+    "navn": "Chips eller brød",
+    "sek": "Brød & bakst",
+    "valgfri": true
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Salt",
+    "sek": "Sauser & krydder"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Pepper",
+    "sek": "Sauser & krydder"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Olje",
+    "sek": "Tørrvarer"
+   }
+  ],
+  "kategorier": [
+   "Middag",
+   "Lønsj",
+   "Brønsj"
+  ],
+  "kilde": "Notion",
+  "metode": "Stek løk og hvitløk i litt olje.\nPaprika inn.\nKnust tomat inn, krydderblanding.\nStek litt.\nLag hull i miksen til egg og fetaost, legg inn og legg lokk på i 5–7 min.",
+  "naering": {},
+  "navn": "Shakshuka",
+  "notater": "",
+  "porsjoner": 1,
+  "tid": 35
+ },
+ "n-surf-bowl": {
+  "ingredienser": [
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Scampi, salma eller laks",
+    "sek": "Kjøtt & fisk"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Risnudler"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Mango",
+    "sek": "Frukt & grønt"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Avokado"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Gulrot"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Ponzu",
+    "sek": "Sauser & krydder"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "navn": "Sesamfrø"
+   }
+  ],
+  "kategorier": [
+   "Middag"
+  ],
+  "kilde": "Notion",
+  "metode": "",
+  "naering": {},
+  "navn": "Surf Bowl",
+  "notater": "",
+  "porsjoner": 1,
+  "tid": 30
+ },
+ "sirupsnipper": {
+  "ingredienser": [],
+  "kategorier": [
+   "Dessert"
+  ],
+  "kilde": "",
+  "metode": "",
+  "naering": {},
+  "navn": "Sirupsnipper",
+  "notater": "Deigen tåler frysing i 2–3 måneder fordi den har lite fritt vann og hjortesaltet først reagerer i ovnen. I kjøleskap holder den seg 1–2 uker, tett innpakket.",
+  "porsjoner": 1
+ },
+ "spaghetti-kongereker": {
+  "ingredienser": [
+   {
+    "enhet": "g",
+    "mengde": 90,
+    "navn": "Spaghetti",
+    "sek": "Tørrvarer"
+   },
+   {
+    "enhet": "g",
+    "mengde": 120,
+    "navn": "Kongereker",
+    "sek": "Kjøtt & fisk"
+   },
+   {
+    "enhet": "stk",
+    "mengde": 0.5,
+    "navn": "Squash",
+    "sek": "Frukt & grønt"
+   },
+   {
+    "enhet": "stk",
+    "mengde": 0.5,
+    "navn": "Tomat",
+    "sek": "Frukt & grønt"
+   },
+   {
+    "enhet": "g",
+    "mengde": 50,
+    "navn": "Hakket løk",
+    "sek": "Frukt & grønt"
+   },
+   {
+    "enhet": "stk",
+    "mengde": 0.5,
+    "navn": "Hvitløk",
+    "sek": "Frukt & grønt"
+   },
+   {
+    "enhet": "stk",
+    "mengde": 0.5,
+    "navn": "Sitrusfrukt",
+    "sek": "Frukt & grønt"
+   },
+   {
+    "enhet": "g",
+    "mengde": 10,
+    "navn": "Ruccola",
+    "sek": "Frukt & grønt"
+   },
+   {
+    "enhet": "stk",
+    "mengde": 0.5,
+    "navn": "Basilikum",
+    "sek": "Frukt & grønt"
+   },
+   {
+    "enhet": "ml",
+    "mengde": 19,
+    "navn": "Crème fraîche",
+    "sek": "Meieri & egg"
+   },
+   {
+    "enhet": "g",
+    "mengde": 2,
+    "navn": "Buljong",
+    "sek": "Sauser & krydder"
+   },
+   {
+    "enhet": "g",
+    "mengde": 0.5,
+    "navn": "Chiliflak",
+    "sek": "Sauser & krydder"
+   },
+   {
+    "enhet": "ss",
+    "mengde": 0.5,
+    "merknad": "¼ ss til steking og ¼ ss til grønnsaker",
+    "navn": "Olje",
+    "sek": "Tørrvarer"
+   },
+   {
+    "enhet": "ss",
+    "mengde": 0.25,
+    "merknad": "til reker",
+    "navn": "Smør",
+    "sek": "Meieri & egg"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "merknad": "en klype til reker og en til grønnsaker",
+    "navn": "Salt",
+    "sek": "Sauser & krydder"
+   }
+  ],
+  "kategorier": [
+   "Middag"
+  ],
+  "kilde": "Oppskriftskort for 2 porsjoner, delt på to",
+  "metode": "",
+  "naering": {
+   "fett": 19.5,
+   "fiber": 8,
+   "karbo": 77.1,
+   "kcal": 627,
+   "protein": 32.7
+  },
+  "navn": "Spaghetti med kongereker",
+  "notater": "Spar ½ dl pastavann.",
+  "porsjoner": 1
+ },
+ "tiramigloop": {
+  "bilde": {
+   "fokus": {
+    "x0": 0.05,
+    "x1": 0.95,
+    "y0": 0.44,
+    "y1": 0.77
+   },
+   "id": "images/tiramigloop.jpg",
+   "url": "images/tiramigloop.jpg"
+  },
+  "gruppeTekst": {
+   "": "Bland alt i en boks på sånn 250ml eller noe jajaja",
+   "Topping": "Bland alt og legg det oppå resten som en glasur, så sleng kakaodrizzle oppå, mmmmmm. Så inn i kjøleskapet over natta."
+  },
+  "ingredienser": [
+   {
+    "enhet": "g",
+    "mengde": 64,
+    "navn": "Havregryn",
+    "sek": "Tørrvarer"
+   },
+   {
+    "enhet": "g",
+    "mengde": 140,
+    "navn": "Havremelk",
+    "sek": "Meieri & egg"
+   },
+   {
+    "enhet": "g",
+    "mengde": 8,
+    "navn": "Chiafrø",
+    "sek": "Tørrvarer"
+   },
+   {
+    "enhet": "g",
+    "mengde": 4,
+    "navn": "Kakaopulver",
+    "sek": "Bakevarer"
+   },
+   {
+    "enhet": "g",
+    "mengde": 1,
+    "navn": "Espressopulver",
+    "sek": "Tørrvarer"
+   },
+   {
+    "enhet": "g",
+    "mengde": 2,
+    "navn": "Sirup",
+    "sek": "Bakevarer"
+   },
+   {
+    "enhet": "g",
+    "gruppe": "Topping",
+    "mengde": 80,
+    "navn": "Gresk yoghurt",
+    "sek": "Meieri & egg"
+   },
+   {
+    "enhet": "g",
+    "gruppe": "Topping",
+    "mengde": 2,
+    "navn": "Sirup",
+    "sek": "Bakevarer"
+   },
+   {
+    "enhet": "g",
+    "gruppe": "Topping",
+    "mengde": 1,
+    "navn": "Vaniljesukker",
+    "sek": "Bakevarer"
+   },
+   {
+    "enhet": "",
+    "gruppe": "Topping",
+    "mengde": null,
+    "navn": "Litt salt",
+    "sek": "Sauser & krydder",
+    "vare": "Salt"
+   },
+   {
+    "enhet": "",
+    "gruppe": "Topping",
+    "mengde": null,
+    "navn": "Kakaodrizzle",
+    "sek": "Bakevarer",
+    "vare": "Kakaopulver"
+   }
+  ],
+  "kategorier": [
+   "Frokost"
+  ],
+  "kilde": "Håndskrevet lapp",
+  "metode": "",
+  "naering": {
+   "fett": 10,
+   "fiber": 13,
+   "karbo": 58,
+   "kcal": 418,
+   "protein": 19
+  },
+  "navn": "Tiramigloop",
+  "notater": "",
+  "porsjoner": 1
+ },
+ "udon-kjottdeig": {
+  "ingredienser": [
+   {
+    "enhet": "g",
+    "mengde": 110,
+    "navn": "Udonnudler",
+    "sek": "Tørrvarer"
+   },
+   {
+    "enhet": "g",
+    "mengde": 125,
+    "navn": "Kjøttdeig av storfe",
+    "sek": "Kjøtt & fisk"
+   },
+   {
+    "enhet": "stk",
+    "mengde": 0.5,
+    "navn": "Pak choi",
+    "sek": "Frukt & grønt"
+   },
+   {
+    "enhet": "stk",
+    "mengde": 0.5,
+    "merknad": "julienne",
+    "navn": "Gulrot",
+    "sek": "Frukt & grønt"
+   },
+   {
+    "enhet": "stk",
+    "mengde": 0.5,
+    "navn": "Løk",
+    "sek": "Frukt & grønt"
+   },
+   {
+    "enhet": "stk",
+    "mengde": 0.5,
+    "navn": "Vårløk",
+    "sek": "Frukt & grønt"
+   },
+   {
+    "enhet": "stk",
+    "mengde": 0.5,
+    "navn": "Sitrusfrukt",
+    "sek": "Frukt & grønt"
+   },
+   {
+    "enhet": "g",
+    "mengde": 2,
+    "navn": "Goan Xacuti",
+    "sek": "Sauser & krydder"
+   },
+   {
+    "enhet": "ml",
+    "mengde": 20,
+    "navn": "Soyasaus",
+    "sek": "Sauser & krydder"
+   },
+   {
+    "enhet": "g",
+    "mengde": 20,
+    "navn": "Søt chilisaus",
+    "sek": "Sauser & krydder"
+   },
+   {
+    "enhet": "g",
+    "mengde": 10,
+    "navn": "Saltede peanøtter",
+    "sek": "Tørrvarer"
+   },
+   {
+    "enhet": "ss",
+    "mengde": 0.5,
+    "merknad": "til steking",
+    "navn": "Olje",
+    "sek": "Tørrvarer"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "merknad": "en klype til kjøtt",
+    "navn": "Salt",
+    "sek": "Sauser & krydder"
+   }
+  ],
+  "kategorier": [
+   "Middag"
+  ],
+  "kilde": "Oppskriftskort for 2 porsjoner, delt på to",
+  "metode": "",
+  "naering": {
+   "fett": 30.3,
+   "fiber": 8.3,
+   "karbo": 57.2,
+   "kcal": 642,
+   "protein": 35.6
+  },
+  "navn": "Udon med kjøttdeig og Goan Xacuti",
+  "notater": "",
+  "porsjoner": 1
+ },
+ "udon-kjottdeig-gochujang": {
+  "bilde": {
+   "fokus": {
+    "x0": 0.05,
+    "x1": 0.89,
+    "y0": 0.54,
+    "y1": 1
+   },
+   "id": "images/udon-kjottdeig.jpg",
+   "url": "images/udon-kjottdeig.jpg"
+  },
+  "familie": "Udon",
+  "gruppeTekst": {
+   "": "Varm opp pannen med olivenolje og ha oppi kjøttdeig. Kutt opp hvitløk, den skal stekes med kjøttet litt før sausen hives oppi. Bland saus 1 mens kjøttet steker, og ha den oppi når den er klar. Kutt opp gulrot og ha oppi. Kutt opp pak choi og chili og ha oppi.",
+   "Nudler og saus 2": "Kok vann og kok udonnudlene i 2,5 min. Lag saus 2, og vend nudlene i sausen når de er ferdige.",
+   "Topping": "Ha alt i en skål og dryss over sesamfrø."
+  },
+  "ingredienser": [
+   {
+    "enhet": "g",
+    "mengde": 200,
+    "naering": {
+     "fett": 24,
+     "fiber": 0,
+     "karbo": 0,
+     "kcal": 360,
+     "protein": 38
+    },
+    "navn": "Kjøttdeig av storfe og svin",
+    "sek": "Kjøtt & fisk"
+   },
+   {
+    "enhet": "fedd",
+    "mengde": 1,
+    "merknad": "ca. 3 g",
+    "naering": {
+     "fett": 0,
+     "fiber": 0,
+     "karbo": 1,
+     "kcal": 4,
+     "protein": 0
+    },
+    "navn": "Hvitløk",
+    "sek": "Frukt & grønt"
+   },
+   {
+    "enhet": "g",
+    "mengde": 107.5,
+    "naering": {
+     "fett": 0,
+     "fiber": 2,
+     "karbo": 7,
+     "kcal": 39,
+     "protein": 1
+    },
+    "navn": "Gulrot",
+    "sek": "Frukt & grønt"
+   },
+   {
+    "enhet": "g",
+    "mengde": 80,
+    "naering": {
+     "fett": 0,
+     "fiber": 1,
+     "karbo": 2,
+     "kcal": 13,
+     "protein": 1
+    },
+    "navn": "Pak choi",
+    "sek": "Frukt & grønt"
+   },
+   {
+    "enhet": "g",
+    "mengde": 11,
+    "naering": {
+     "fett": 0,
+     "fiber": 0,
+     "karbo": 1,
+     "kcal": 4,
+     "protein": 0
+    },
+    "navn": "Rød chili",
+    "sek": "Frukt & grønt"
+   },
+   {
+    "enhet": "g",
+    "mengde": 4,
+    "naering": {
+     "fett": 4,
+     "fiber": 0,
+     "karbo": 0,
+     "kcal": 36,
+     "protein": 0
+    },
+    "navn": "Olivenolje",
+    "sek": "Tørrvarer"
+   },
+   {
+    "enhet": "g",
+    "gruppe": "Saus 1",
+    "mengde": 12,
+    "naering": {
+     "fett": 0,
+     "fiber": 0,
+     "karbo": 1,
+     "kcal": 9,
+     "protein": 1
+    },
+    "navn": "Soyasaus",
+    "sek": "Sauser & krydder"
+   },
+   {
+    "enhet": "g",
+    "gruppe": "Saus 1",
+    "mengde": 4,
+    "merknad": "eller agave",
+    "naering": {
+     "fett": 0,
+     "fiber": 0,
+     "karbo": 3,
+     "kcal": 12.5,
+     "protein": 0
+    },
+    "navn": "Honning",
+    "sek": "Tørrvarer"
+   },
+   {
+    "enhet": "g",
+    "gruppe": "Saus 1",
+    "mengde": 4,
+    "naering": {
+     "fett": 0,
+     "fiber": 0,
+     "karbo": 0,
+     "kcal": 1,
+     "protein": 0
+    },
+    "navn": "Riseddik",
+    "sek": "Sauser & krydder"
+   },
+   {
+    "enhet": "g",
+    "gruppe": "Saus 1",
+    "mengde": 14,
+    "naering": {
+     "fett": 0,
+     "fiber": 0,
+     "karbo": 6,
+     "kcal": 32,
+     "protein": 1
+    },
+    "navn": "Gochujang",
+    "sek": "Sauser & krydder"
+   },
+   {
+    "enhet": "g",
+    "gruppe": "Nudler og saus 2",
+    "mengde": 200,
+    "naering": {
+     "fett": 1,
+     "fiber": 1,
+     "karbo": 58,
+     "kcal": 280,
+     "protein": 8
+    },
+    "navn": "Udonnudler, ferske",
+    "sek": "Tørrvarer",
+    "vare": "Udonnudler"
+   },
+   {
+    "enhet": "g",
+    "gruppe": "Nudler og saus 2",
+    "mengde": 12,
+    "naering": {
+     "fett": 0,
+     "fiber": 0,
+     "karbo": 1,
+     "kcal": 9,
+     "protein": 1
+    },
+    "navn": "Soyasaus",
+    "sek": "Sauser & krydder"
+   },
+   {
+    "enhet": "g",
+    "gruppe": "Nudler og saus 2",
+    "mengde": 4,
+    "merknad": "eller agave",
+    "naering": {
+     "fett": 0,
+     "fiber": 0,
+     "karbo": 3,
+     "kcal": 12.5,
+     "protein": 0
+    },
+    "navn": "Honning",
+    "sek": "Tørrvarer"
+   },
+   {
+    "enhet": "g",
+    "gruppe": "Nudler og saus 2",
+    "mengde": 4,
+    "naering": {
+     "fett": 0,
+     "fiber": 0,
+     "karbo": 0,
+     "kcal": 1,
+     "protein": 0
+    },
+    "navn": "Riseddik",
+    "sek": "Sauser & krydder"
+   },
+   {
+    "enhet": "g",
+    "gruppe": "Nudler og saus 2",
+    "mengde": 8,
+    "naering": {
+     "fett": 0,
+     "fiber": 0,
+     "karbo": 2,
+     "kcal": 10,
+     "protein": 0
+    },
+    "navn": "Sriracha",
+    "sek": "Sauser & krydder"
+   },
+   {
+    "enhet": "g",
+    "gruppe": "Nudler og saus 2",
+    "mengde": 4,
+    "naering": {
+     "fett": 2,
+     "fiber": 0,
+     "karbo": 1,
+     "kcal": 26,
+     "protein": 1
+    },
+    "navn": "Tahini",
+    "sek": "Sauser & krydder"
+   },
+   {
+    "enhet": "",
+    "gruppe": "Topping",
+    "mengde": null,
+    "navn": "Sesamfrø",
+    "sek": "Tørrvarer",
+    "valgfri": true
+   }
+  ],
+  "kategorier": [
+   "Middag"
+  ],
+  "kilde": "",
+  "metode": "",
+  "naering": {
+   "fett": 31,
+   "fiber": 4,
+   "karbo": 86,
+   "kcal": 848,
+   "protein": 52
+  },
+  "navn": "Udon med kjøttdeig",
+  "notater": "Næringsinnholdet for hele retten er fra tracking-appen. Fordelingen av fett, protein og karbo per ingrediens er et anslag som summerer seg til totalen.",
+  "porsjoner": 1,
+  "versjon": "Kjøttdeig"
+ },
+ "udon-kylling": {
+  "bilde": {
+   "fokus": {
+    "x0": 0.1,
+    "x1": 0.84,
+    "y0": 0.5,
+    "y1": 0.93
+   },
+   "id": "images/udon-kylling.jpg",
+   "url": "images/udon-kylling.jpg"
+  },
+  "familie": "Udon",
+  "gruppeTekst": {
+   "": "Stek kyllingen i airfryer på 190 °C i 18 minutter. Imens varmer du opp pannen med olivenolje. Kutt løk, gulrot og hvitløk og stek dem i pannen. Bland saus 1 og ha den over grønnsakene. Skjær kyllingen i skiver og vend den inn i sausen.",
+   "Nudler og saus 2": "Kok vann og kok udonnudlene i 2,5 min. Lag saus 2, og vend nudlene i sausen når de er ferdige.",
+   "Topping": "Ha alt i en skål, legg jalapeño på toppen og dryss over sesamfrø."
+  },
+  "ingredienser": [
+   {
+    "enhet": "g",
+    "mengde": 200,
+    "navn": "Kyllingfilet",
+    "sek": "Kjøtt & fisk"
+   },
+   {
+    "enhet": "fedd",
+    "mengde": 1,
+    "merknad": "ca. 3 g",
+    "navn": "Hvitløk",
+    "sek": "Frukt & grønt"
+   },
+   {
+    "enhet": "g",
+    "mengde": 107.5,
+    "navn": "Gulrot",
+    "sek": "Frukt & grønt"
+   },
+   {
+    "enhet": "stk",
+    "mengde": 0.5,
+    "navn": "Løk",
+    "sek": "Frukt & grønt"
+   },
+   {
+    "enhet": "g",
+    "mengde": 4,
+    "navn": "Olivenolje",
+    "sek": "Tørrvarer"
+   },
+   {
+    "enhet": "g",
+    "gruppe": "Saus 1",
+    "mengde": 12,
+    "navn": "Soyasaus",
+    "sek": "Sauser & krydder"
+   },
+   {
+    "enhet": "g",
+    "gruppe": "Saus 1",
+    "mengde": 4,
+    "merknad": "eller agave",
+    "navn": "Honning",
+    "sek": "Tørrvarer"
+   },
+   {
+    "enhet": "g",
+    "gruppe": "Saus 1",
+    "mengde": 4,
+    "navn": "Riseddik",
+    "sek": "Sauser & krydder"
+   },
+   {
+    "enhet": "g",
+    "gruppe": "Saus 1",
+    "mengde": 14,
+    "navn": "Gochujang",
+    "sek": "Sauser & krydder"
+   },
+   {
+    "enhet": "g",
+    "gruppe": "Nudler og saus 2",
+    "mengde": 200,
+    "navn": "Udonnudler, ferske",
+    "sek": "Tørrvarer",
+    "vare": "Udonnudler"
+   },
+   {
+    "enhet": "g",
+    "gruppe": "Nudler og saus 2",
+    "mengde": 12,
+    "navn": "Soyasaus",
+    "sek": "Sauser & krydder"
+   },
+   {
+    "enhet": "g",
+    "gruppe": "Nudler og saus 2",
+    "mengde": 4,
+    "merknad": "eller agave",
+    "navn": "Honning",
+    "sek": "Tørrvarer"
+   },
+   {
+    "enhet": "g",
+    "gruppe": "Nudler og saus 2",
+    "mengde": 4,
+    "navn": "Riseddik",
+    "sek": "Sauser & krydder"
+   },
+   {
+    "enhet": "g",
+    "gruppe": "Nudler og saus 2",
+    "mengde": 8,
+    "navn": "Sriracha",
+    "sek": "Sauser & krydder"
+   },
+   {
+    "enhet": "g",
+    "gruppe": "Nudler og saus 2",
+    "mengde": 4,
+    "navn": "Tahini",
+    "sek": "Sauser & krydder"
+   },
+   {
+    "enhet": "stk",
+    "gruppe": "Topping",
+    "mengde": 1,
+    "merknad": "i skiver",
+    "navn": "Jalapeño",
+    "sek": "Frukt & grønt"
+   },
+   {
+    "enhet": "",
+    "gruppe": "Topping",
+    "mengde": null,
+    "navn": "Sesamfrø",
+    "sek": "Tørrvarer",
+    "valgfri": true
+   }
+  ],
+  "kategorier": [
+   "Middag"
+  ],
+  "kilde": "",
+  "metode": "",
+  "navn": "Udon med kylling",
+  "notater": "",
+  "porsjoner": 1,
+  "versjon": "Kylling"
+ },
+ "udon-morbrad": {
+  "ingredienser": [
+   {
+    "enhet": "g",
+    "mengde": 220,
+    "navn": "Udonnudler",
+    "sek": "Tørrvarer"
+   },
+   {
+    "enhet": "g",
+    "mengde": 150,
+    "navn": "Storfe mørbrad",
+    "sek": "Kjøtt & fisk"
+   },
+   {
+    "enhet": "g",
+    "mengde": 100,
+    "navn": "Sjampinjong",
+    "sek": "Frukt & grønt"
+   },
+   {
+    "enhet": "stk",
+    "mengde": 0.5,
+    "navn": "Løk",
+    "sek": "Frukt & grønt"
+   },
+   {
+    "enhet": "stk",
+    "mengde": 0.5,
+    "navn": "Pak choi",
+    "sek": "Frukt & grønt"
+   },
+   {
+    "enhet": "stk",
+    "mengde": 0.5,
+    "navn": "Hvitløk",
+    "sek": "Frukt & grønt"
+   },
+   {
+    "enhet": "stk",
+    "mengde": 0.5,
+    "navn": "Vårløk",
+    "sek": "Frukt & grønt"
+   },
+   {
+    "enhet": "stk",
+    "mengde": 0.25,
+    "navn": "Agurk",
+    "sek": "Frukt & grønt"
+   },
+   {
+    "enhet": "stk",
+    "mengde": 0.5,
+    "navn": "Sitrusfrukt",
+    "sek": "Frukt & grønt"
+   },
+   {
+    "enhet": "g",
+    "mengde": 30,
+    "navn": "Hoisinsaus",
+    "sek": "Sauser & krydder"
+   },
+   {
+    "enhet": "ml",
+    "mengde": 10,
+    "navn": "Soyasaus",
+    "sek": "Sauser & krydder"
+   },
+   {
+    "enhet": "g",
+    "mengde": 5,
+    "navn": "Sesamfrø, ristede",
+    "sek": "Tørrvarer"
+   },
+   {
+    "enhet": "ss",
+    "mengde": 0.5,
+    "merknad": "til steking",
+    "navn": "Olje",
+    "sek": "Tørrvarer"
+   },
+   {
+    "enhet": "ts",
+    "mengde": 0.25,
+    "merknad": "til sylting",
+    "navn": "Sukker",
+    "sek": "Bakevarer"
+   },
+   {
+    "enhet": "",
+    "mengde": null,
+    "merknad": "en god klype til kjøtt og en til sylting",
+    "navn": "Salt",
+    "sek": "Sauser & krydder"
+   }
+  ],
+  "kategorier": [
+   "Middag"
+  ],
+  "kilde": "Oppskriftskort for 2 porsjoner, delt på to",
+  "metode": "",
+  "naering": {
+   "fett": 15.7,
+   "fiber": 9.5,
+   "karbo": 81.6,
+   "kcal": 677,
+   "protein": 51.2
+  },
+  "navn": "Udon med mørbrad og sjampinjong",
+  "notater": "Vann: ½ ss til sylting og ¼ dl til saus.\nNår steg 1 sier «halvparten av soyasausen», blir det 1 ts for én porsjon.",
+  "porsjoner": 1
+ }
+}
