@@ -35,4 +35,5 @@ Bilder lagt til i appen havner som `images/app-*.jpg` uten `fokus`. Når brukere
 ## Endre appen
 - `index.html` inneholder all CSS og app-logikk. `store.js` etterligner db-APIet fra Claude-artefakten appen kom fra.
 - Øk `CACHE`-navnet i `sw.js` når skallet endres, så telefoner får ny versjon. Navnet må begynne med `kb-`, siden Cocktailbibliotek ligger på samme domene.
+- «Hva kan jeg lage?» bruker ikke noe API. Brukeren har valgt at forslagene lages i Claude-appen: Kokeboka viser egne oppskrifter som passer, og deler bilde og ferdig tekst (`ideaPrompt`). Bildene skal aldri inn i repoet, som er offentlig.
 - Test mobilvisning (375 og 320 px bredde): ingen sidelengs scrolling.
