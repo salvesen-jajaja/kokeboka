@@ -1,27 +1,6 @@
 {
- "custom": [
-  {
-   "navn": "Jalapeño",
-   "sek": "Frukt & grønt"
-  },
-  {
-   "navn": "Biff",
-   "sek": "Kjøtt & fisk"
-  },
-  {
-   "navn": "Cola Zero",
-   "sek": "Annet"
-  },
-  {
-   "navn": "Udon",
-   "sek": "Annet"
-  },
-  {
-   "navn": "Sesamdressing",
-   "sek": "Sauser & krydder"
-  }
- ],
  "have": [
+  "'nduja",
   "agurk",
   "akasiehonning",
   "balsamico",
@@ -35,6 +14,7 @@
   "egg",
   "espressopulver",
   "gochujang",
+  "grana padano",
   "gresk yoghurt",
   "gräddost",
   "gulrot",
@@ -55,6 +35,7 @@
   "lime",
   "majones",
   "melk",
+  "mezzi rigatoni",
   "mozzarella",
   "olivenolje",
   "pak choi",
@@ -79,8 +60,28 @@
   "udonnudler",
   "vaniljesukker",
   "yoghurt",
-  "yt protein sjokolade",
-  "'nduja",
-  "mezzi rigatoni"
+  "yt protein sjokolade"
+ ],
+ "custom": [
+  {
+   "navn": "Jalapeño",
+   "sek": "Frukt & grønt"
+  },
+  {
+   "navn": "Biff",
+   "sek": "Kjøtt & fisk"
+  },
+  {
+   "navn": "Cola Zero",
+   "sek": "Annet"
+  },
+  {
+   "navn": "Udon",
+   "sek": "Annet"
+  },
+  {
+   "navn": "Sesamdressing",
+   "sek": "Sauser & krydder"
+  }
  ]
 }
