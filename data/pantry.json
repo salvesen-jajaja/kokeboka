@@ -1,4 +1,26 @@
 {
+ "custom": [
+  {
+   "navn": "Jalapeño",
+   "sek": "Frukt & grønt"
+  },
+  {
+   "navn": "Biff",
+   "sek": "Kjøtt & fisk"
+  },
+  {
+   "navn": "Cola Zero",
+   "sek": "Annet"
+  },
+  {
+   "navn": "Udon",
+   "sek": "Annet"
+  },
+  {
+   "navn": "Sesamdressing",
+   "sek": "Sauser & krydder"
+  }
+ ],
  "have": [
   "agurk",
   "akasiehonning",
@@ -57,28 +79,8 @@
   "udonnudler",
   "vaniljesukker",
   "yoghurt",
-  "yt protein sjokolade"
- ],
- "custom": [
-  {
-   "navn": "Jalapeño",
-   "sek": "Frukt & grønt"
-  },
-  {
-   "navn": "Biff",
-   "sek": "Kjøtt & fisk"
-  },
-  {
-   "navn": "Cola Zero",
-   "sek": "Annet"
-  },
-  {
-   "navn": "Udon",
-   "sek": "Annet"
-  },
-  {
-   "navn": "Sesamdressing",
-   "sek": "Sauser & krydder"
-  }
+  "yt protein sjokolade",
+  "'nduja",
+  "mezzi rigatoni"
  ]
 }
