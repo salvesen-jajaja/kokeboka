@@ -143,7 +143,15 @@ main .wrap{padding-block:18px 70px}
 .nut4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.nut4 b{display:block;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
 .nut4 span{font-size:.74rem;color:var(--muted);display:flex;align-items:center;gap:5px;white-space:nowrap}.nut4 .pc{font-size:.68rem;white-space:normal;line-height:1.2;margin-top:2px}.sw{display:inline-block;width:8px;height:8px;border-radius:2px}
 .sc{font-weight:600;color:var(--red)}
-.gtxt{margin:8px 0 12px;font-size:.95rem;white-space:pre-wrap;max-width:65ch}
+.steps-l{list-style:none;margin:0;padding:0}
+.stephd{font-weight:600;margin:16px 0 2px}.stephd:first-child{margin-top:0}
+.step{display:grid;grid-template-columns:1.5em minmax(0,1fr) 24px;column-gap:10px;align-items:start;width:100%;padding:12px 0;border:0;border-bottom:1px solid var(--line);background:none;text-align:left;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.step .no{font-family:var(--f-head);font-weight:700;font-size:1.3rem;line-height:1.5rem;color:var(--red);font-variant-numeric:lining-nums}
+.step .cue{display:block;font-weight:600;margin-bottom:2px}
+.step .tx{transition:opacity .15s}
+.step svg{width:24px;height:24px;color:var(--ok);opacity:0;transform:scale(.6);transition:opacity .15s,transform .15s}
+.step[aria-pressed="true"] svg{opacity:1;transform:none}.step[aria-pressed="true"] .tx,.step[aria-pressed="true"] .no{opacity:.45}
+.stepact{display:flex;gap:18px}
 .gadd{background:none;border:0;color:var(--muted);font-size:.85rem;padding:6px 0;cursor:pointer;min-height:32px}.gadd:hover{color:var(--red)}
 .edt{cursor:text;border-radius:6px;transition:background .15s}.edt:hover{background:var(--paper-2)}
 .ph{color:var(--muted);font-style:italic}
@@ -364,7 +372,7 @@ const cartSVG=`<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 3h2.2l2 9
 function showRecipe(id){
   const r=S.recipes.find(x=>x.id===id);if(!r)return;confirmDel=false;const base=r.porsjoner||1;
   const V=vars(r);if(vSel>=V.length)vSel=0;const v=V.length?V[vSel]:null;
-  const groups=[];for(const[ix,i]of[...ings(r),...vIngs(v).map(x=>({...x,gruppe:x.gruppe||"Pålegg",_v:1}))].map((x,ix)=>[ix,{...x,_ix:ix}])){const g=i.gruppe||"";let G=groups.find(x=>x[0]===g);if(!G){G=[g,[]];groups.push(G)}G[1].push(i)}
+  $("#sheet").dataset.next=id;const groups=[];for(const[ix,i]of[...ings(r),...vIngs(v).map(x=>({...x,gruppe:x.gruppe||"Pålegg",_v:1}))].map((x,ix)=>[ix,{...x,_ix:ix}])){const g=i.gruppe||"";let G=groups.find(x=>x[0]===g);if(!G){G=[g,[]];groups.push(G)}G[1].push(i)}
   const row=i=>{const tn=target(i,v),k=key(tn),has=hasI(i),ol=olI(i);const a=typeof i.mengde==="number"?frac(i.mengde*serv/base):(i.mengde||"");
     const dot=`<div class="hv">${has?"":`<button class="dotbtn cart${ol?" on":""}" data-dot="${esc(k)}" data-navn="${esc(tn)}" aria-pressed="${ol}" aria-label="${esc(ol?tn+" står på handlelisten. Trykk for å fjerne.":"Legg "+tn+" i handlelisten")}">${ol?cartOnSVG:cartSVG}</button>`}<button class="dotbtn" data-hv="${i._ix}" aria-pressed="${has}" aria-label="${esc((has?"Har ":"Har ikke ")+tn+". Trykk for å endre.")}"><span class="dot ${has?"":(i.valgfri?"base":"miss")}"></span></button></div>`;
     return `<tr><td class="amt">${esc(a)} ${a!==""?esc(i.enhet||""):""}</td><td>${ed?.f==="ing"&&ed.ix===i._ix?`<div class="edbox"><input class="input" id="ed-navn" value="${esc(i.navn)}" aria-label="Ingrediens"><div class="row"><input class="input" id="ed-mengde" inputmode="decimal" value="${esc(i.mengde==null?"":String(i.mengde).replace(".",","))}" placeholder="Mengde" aria-label="Mengde" style="flex:1"><select class="input" id="ed-enhet" aria-label="Enhet" style="flex:1">${UNITS.map(u=>`<option value="${u}" ${(i.enhet||"")===u?"selected":""}>${u||"–"}</option>`).join("")}</select></div><input class="input" id="ed-merk" value="${esc(i.merknad||"")}" placeholder="Notat, f.eks. revet" aria-label="Notat"><label class="check" style="display:flex;gap:8px;align-items:center;font-size:.92rem"><input type="checkbox" id="ed-valg" ${i.valgfri?"checked":""} style="width:20px;height:20px;accent-color:var(--red)"> Valgfri</label><div class="row"><button class="btn ghost" data-act="edcancel">Avbryt</button><button class="btn primary" data-act="edsave">Lagre</button></div></div>`:`<span class="edt" data-ed="ing" data-ix="${i._ix}">${esc(i.navn)}</span>`}${ed?.f==="ing"&&ed.ix===i._ix?"":"<span>"}${i.valgfri?` <span class="sub">· valgfri</span>`:""}${i.merknad?` <span class="sub">· ${esc(i.merknad)}</span>`:""}${i.eller?.length&&v?.brodInfo?` <span class="sub">· ${esc(v.brodInfo.navn||"")}${v.brodInfo.naering?.kcal!=null?` · ${fmt(v.brodInfo.naering.kcal*serv/base)} kcal`:""}</span>`:""}${i.naering?.kcal!=null?` <span class="sub">· ${fmt(i.naering.kcal*serv/base)} kcal</span>`:""}${ed?.f==="ing"&&ed.ix===i._ix?"":"</span>"}</td><td class="have">${dot}</td></tr>`};
@@ -399,7 +407,7 @@ function showRecipe(id){
     ${txtBlock("metode","Slik gjør du","Trykk for å skrive fremgangsmåte",r.metode,serv/(r.porsjoner||1))}
     ${txtBlock("notater","Notater","Trykk for å skrive et notat",r.notater)}
     ${r.kilde?`<p class="note">Kilde: ${esc(r.kilde)}</p>`:""}
-    <p class="note">Trykk på navnet, en ingrediens eller en tekst for å endre den.</p>
+    <p class="note">Trykk på navnet, en ingrediens eller et notat for å endre det.</p>
     <button class="btn primary big" data-act="share">Del oppskriftskort${serv!==1?` (${serv} porsjoner)`:""}</button>
     <div class="actions">${V.length?"":`<button class="btn ghost" data-act="vnew">+ Variant</button>`}<button class="btn ghost danger" data-act="del">Slett</button><button class="btn" data-act="edit">Rediger</button></div>
   </div>`);
@@ -517,10 +525,27 @@ let ed=null;
 const UNIT_RE=/(\d+(?:[.,]\d+)?)(\s?)(ml|dl|cl|liter|l|gram|g|kg|ss|ts|stk|fedd)(?![a-zA-ZæøåÆØÅ])/gi;
 function scaleTxt(t,f){if(!t||f===1)return t;return String(t).replace(UNIT_RE,(m,n,sp,u)=>fmt(Number(n.replace(",","."))*f)+sp+u)}
 function scaleHTML(t,f){const e=esc(t);if(f===1)return e;return e.replace(UNIT_RE,(m,n,sp,u)=>`<b class="sc">${fmt(Number(n.replace(",","."))*f)}${sp}${u}</b>`)}
+// fremgangsmåte som trinn: linjer blir trinn, lange avsnitt deles i setninger, «STORE BOKSTAVER:» blir stikkord over trinnet
+function parseSteps(t){const L=String(t||"").split(/\n+/).map(x=>x.trim()).filter(Boolean),out=[];
+  for(const raw of L){const m=raw.match(/^(?:\d+[.)]|[-•*])\s+(.*)$/),line=m?m[1]:raw;
+    if(!m&&/^[^.!?]{1,40}:$/.test(line)){out.push({hd:line.slice(0,-1)});continue}
+    const c=line.match(/^([^a-zæøå:]{3,40}):\s+(.+)$/);if(c){out.push({cue:c[1][0]+c[1].slice(1).toLowerCase(),tx:c[2]});continue}
+    if(!m&&(L.length===1||line.length>140))line.split(/(?<=[.!?])\s+(?=[A-ZÆØÅ])/).forEach(x=>out.push({tx:x}));else out.push({tx:line})}
+  return out}
+// avkryssede trinn huskes på enheten i 12 timer, så de er der når skjermen har vært låst, men borte neste gang retten lages
+const STEP_H=12*36e5;
+const stepStore=()=>{try{const o=JSON.parse(localStorage.getItem("kb-steps")||"{}");for(const k in o)if(!(Date.now()-o[k].t<STEP_H))delete o[k];return o}catch{return{}}};
+const stepsDone=id=>new Set(stepStore()[id]?.d||[]);
+function saveSteps(id,set){const o=stepStore();if(set.size)o[id]={t:Date.now(),d:[...set]};else delete o[id];try{localStorage.setItem("kb-steps",JSON.stringify(o))}catch{}}
+const tickSVG=`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.700 4.700L19 7.500"/></svg>`;
+function stepsHTML(id,blk,t,sf,edAttr){const P=parseSteps(t),D=stepsDone(id),many=P.filter(p=>p.tx).length>1;let n=0,any=false;
+  const li=P.map(p=>{if(p.hd)return `<li class="stephd">${esc(p.hd)}</li>`;const k=blk+"|"+(p.cue||"")+p.tx,on=D.has(k);any=any||on;n++;
+    return `<li><button type="button" class="step" data-step="${esc(k)}" aria-pressed="${on}"><span class="no">${many?n:""}</span><span class="tx">${p.cue?`<span class="cue">${esc(p.cue)}</span>`:""}${scaleHTML(p.tx,sf)}</span>${tickSVG}</button></li>`}).join("");
+  return `<div class="stepsb"><ol class="steps-l">${li}</ol><div class="stepact"><button type="button" class="gadd" ${edAttr}>Rediger</button><button type="button" class="gadd" data-stepreset ${any?"":"hidden"}>Fjern haker</button></div></div>`}
 function gtx(r,v,g,vv){const t=((vv?v?.gruppeTekst:r.gruppeTekst)||{})[g]||"";const k=(vv?"v:":"r:")+g;
   if(ed?.f==="gt"&&ed.k===k)return `<div class="edbox" style="margin:6px 0"><textarea class="input" id="ed-txt" style="min-height:90px" placeholder="F.eks. Bland alt i et glass og la det stå over natten.">${esc(t)}</textarea><div class="row"><button class="btn ghost" data-act="edcancel">Avbryt</button><button class="btn primary" data-act="edsave">Lagre</button></div></div>`;
-  return t?`<p class="gtxt edt" data-ed="gt" data-k="${esc(k)}">${scaleHTML(t,serv/(r.porsjoner||1))}</p>`:`<button class="gadd" data-ed="gt" data-k="${esc(k)}">+ Legg til instruks</button>`}
-function txtBlock(f,label,ph,val,sf=1){return `<div><p class="label">${label}</p>${ed?.f===f?`<div class="edbox"><textarea class="input" id="ed-txt" style="min-height:140px">${esc(val||"")}</textarea><div class="row"><button class="btn ghost" data-act="edcancel">Avbryt</button><button class="btn primary" data-act="edsave">Lagre</button></div></div>`:`<p class="text edt" data-ed="${f}">${val?scaleHTML(val,sf):`<span class="ph">${ph}</span>`}</p>`}</div>`}
+  return t?stepsHTML(r.id,(vv?"v"+vSel+":":"r:")+g,t,serv/(r.porsjoner||1),`data-ed="gt" data-k="${esc(k)}"`):`<button class="gadd" data-ed="gt" data-k="${esc(k)}">+ Legg til instruks</button>`}
+function txtBlock(f,label,ph,val,sf=1){return `<div><p class="label">${label}</p>${ed?.f===f?`<div class="edbox"><textarea class="input" id="ed-txt" style="min-height:140px">${esc(val||"")}</textarea><div class="row"><button class="btn ghost" data-act="edcancel">Avbryt</button><button class="btn primary" data-act="edsave">Lagre</button></div></div>`:f==="metode"&&val?stepsHTML($("#sheet").dataset.next,"m",val,sf,`data-ed="metode"`):`<p class="text edt" data-ed="${f}">${val?scaleHTML(val,sf):`<span class="ph">${ph}</span>`}</p>`}</div>`}
 async function saveEd(id){const r=S.recipes.find(x=>x.id===id);if(!r||!db||!ed)return;let upd={};
   if(ed.f==="navn"){const t=$("#ed-txt").value.trim();if(!t){toast("Navnet kan ikke være tomt");return}upd.navn=t}
   else if(ed.f==="metode"||ed.f==="notater")upd[ed.f]=$("#ed-txt").value.trim();
@@ -785,6 +810,8 @@ $("#sheet").addEventListener("click",e=>{
   const st=e.target.closest("[data-smstep]");if(st){sm.step=Number(st.dataset.smstep);showStore();return}
   const sa=e.target.closest("[data-smadd]");if(sa){const r=S.recipes.find(x=>x.id===sa.dataset.smadd);const vi=Number(sa.dataset.vi);const v=vi>=0?vars(r)[vi]:null;const l=missing(r,v).filter(i=>!olI(i));l.forEach(i=>addShop(target(i,v),v?r.navn+": "+v.navn:r.navn,i.eller?.length?null:i.sek));toast(`${l.length} ${l.length===1?"vare":"varer"} lagt i handlelisten`);sm.keep=true;showStore();return}
   const so=e.target.closest("[data-smopen]");if(so){const r=S.recipes.find(x=>x.id===so.dataset.smopen);serv=r?.porsjoner||1;vSel=Math.max(0,Number(so.dataset.vi));sm.back=true;showRecipe(so.dataset.smopen);return}
+  const sp=e.target.closest("[data-step]");if(sp){const D=stepsDone(id),k=sp.dataset.step,on=!D.has(k);on?D.add(k):D.delete(k);saveSteps(id,D);sp.setAttribute("aria-pressed",on);const B=sp.closest(".stepsb");B.querySelector("[data-stepreset]").hidden=!B.querySelector('.step[aria-pressed="true"]');return}
+  const sr=e.target.closest("[data-stepreset]");if(sr){const D=stepsDone(id);sr.closest(".stepsb").querySelectorAll(".step").forEach(x=>{D.delete(x.dataset.step);x.setAttribute("aria-pressed","false")});saveSteps(id,D);sr.hidden=true;return}
   const et=e.target.closest("[data-ed]");if(et&&sh.dataset.mode==="recipe"){ed={f:et.dataset.ed,ix:Number(et.dataset.ix),k:et.dataset.k};const y=sh.scrollTop;showRecipe(id);sh.scrollTop=y;const f=$("#ed-txt")||$("#ed-navn");if(f){f.focus();try{f.setSelectionRange(f.value.length,f.value.length)}catch{}}return}
   const hv=e.target.closest("[data-hv]");if(hv){const r=S.recipes.find(x=>x.id===id),v=vars(r)[vSel]||null,y=sh.scrollTop;const i=[...ings(r),...vIngs(v)][Number(hv.dataset.hv)];if(!i)return;
     if(hasI(i)){(i.eller?.length?i.eller:[i.vare||i.navn]).forEach(n=>S.have.delete(key(n)));toast(target(i,v)+" fjernet fra Hjemme")}else{S.have.add(key(target(i,v)));toast(target(i,v)+" registrert hjemme")}
