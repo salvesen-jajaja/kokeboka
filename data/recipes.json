@@ -2815,5 +2815,86 @@
   "navn": "Udon med mørbrad og sjampinjong",
   "notater": "Vann: ½ ss til sylting og ¼ dl til saus.\nNår steg 1 sier «halvparten av soyasausen», blir det 1 ts for én porsjon.",
   "porsjoner": 1
+ },
+ "nduja-carbonara-med-rosenkal": {
+  "navn": "'Nduja-carbonara med rosenkål",
+  "kategorier": [
+   "Middag"
+  ],
+  "porsjoner": 1,
+  "tid": 25,
+  "ingredienser": [
+   {
+    "navn": "Mezzi rigatoni",
+    "mengde": 90,
+    "enhet": "g",
+    "sek": "Tørrvarer"
+   },
+   {
+    "navn": "Rosenkål, frossen",
+    "mengde": 150,
+    "enhet": "g",
+    "sek": "Frys",
+    "vare": "Rosenkål",
+    "merknad": "anslått mengde"
+   },
+   {
+    "navn": "'Nduja",
+    "mengde": 20,
+    "enhet": "g",
+    "sek": "Kjøtt & fisk",
+    "merknad": "ca. 1 ss"
+   },
+   {
+    "navn": "Egg",
+    "mengde": 1,
+    "enhet": "stk",
+    "sek": "Meieri & egg"
+   },
+   {
+    "navn": "Eggeplomme",
+    "mengde": 1,
+    "enhet": "stk",
+    "sek": "Meieri & egg",
+    "vare": "Egg"
+   },
+   {
+    "navn": "Grana Padano",
+    "mengde": 30,
+    "enhet": "g",
+    "sek": "Meieri & egg",
+    "merknad": "finrevet"
+   },
+   {
+    "navn": "Hvitløk",
+    "mengde": 0.5,
+    "enhet": "fedd",
+    "sek": "Frukt & grønt"
+   },
+   {
+    "navn": "Lime",
+    "mengde": null,
+    "enhet": "",
+    "sek": "Frukt & grønt",
+    "merknad": "litt revet skall"
+   },
+   {
+    "navn": "Salt",
+    "mengde": null,
+    "enhet": "",
+    "sek": "Sauser & krydder",
+    "merknad": "til pastavannet"
+   }
+  ],
+  "metode": "1. FØRST: Sett på en stor kjele med lettsaltet vann på full varme.\n2. MENS VANNET VARMES: Riv osten og limeskallet. Finhakk hvitløken. Visp egg, eggeplomme og det meste av osten i en bolle. Sett stekepanna klar med 'nduja i, men ikke skru på varmen ennå.\n3. VANNET KOKER: Ha i pastaen. Still klokka på 1 minutt kortere enn det står på posen.\n4. 7 MIN IGJEN: Ha den frosne rosenkålen i samme kjele. Hold full varme så det raskt koker igjen.\n5. 4 MIN IGJEN: Skru stekepanna på middels lav varme. Smelt 'nduja i 2 minutter, og ha i hvitløken det siste halve minuttet. Ta panna av varmen og la den vente.\n6. KLOKKA RINGER: Spar 1 dl av kokevannet. Sil av pasta og rosenkål.\n7. Vend pasta og rosenkål inn i panna med 3 ss kokevann, fortsatt av varmen. Vent i 30 sekunder.\n8. Rør inn eggeblandingen raskt. Spe med litt kokevann til sausen er blank. Ikke sett panna tilbake på varmen, for da blir det eggerøre.\n9. Topp med resten av osten og limeskallet. Smak før du salter. Spis med en gang.",
+  "notater": "Mengden rosenkål og alt næringsinnhold er anslag. Store rosenkål kan deles i to etter silingen.",
+  "kilde": "Forslag fra Claude ut fra det som var hjemme",
+  "naering": {
+   "kcal": 740,
+   "protein": 39,
+   "fett": 30,
+   "karbo": 73,
+   "fiber": 9
+  }
  }
 }
