@@ -2860,7 +2860,7 @@
    },
    {
     "navn": "Grana Padano",
-    "mengde": 30,
+    "mengde": 20,
     "enhet": "g",
     "sek": "Meieri & egg",
     "merknad": "finrevet"
@@ -2890,9 +2890,9 @@
   "notater": "Mengden rosenkål og alt næringsinnhold er anslag. Store rosenkål kan deles i to etter silingen.",
   "kilde": "Forslag fra Claude ut fra det som var hjemme",
   "naering": {
-   "kcal": 740,
-   "protein": 39,
-   "fett": 30,
+   "kcal": 700,
+   "protein": 36,
+   "fett": 27,
    "karbo": 73,
    "fiber": 9
   }
